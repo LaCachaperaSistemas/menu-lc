@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>La Cachapera - Carta</title>
+    <meta name="description" content="Carta online de La Cachapera - Auténtica comida venezolana">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header class="header">
+        <div class="header-container">
+            <div class="logo">
+                <img src="images/logo.png" alt="La Cachapera">
+            </div>
+            <div class="header-controls">
+                <div class="local-selector">
+                    <select id="local-select">
+                        <option value="general">General</option>
+                        <option value="villarroel">Villarroel</option>
+                        <option value="sagrada">Sagrada Familia</option>
+                        <option value="chueca">Chueca</option>
+                        <option value="poblenou">Poblenou</option>
+                        <option value="sueca">Sueca</option>
+                    </select>
+                </div>
+                <div class="language-selector">
+                    <button class="lang-btn active" data-lang="es">
+                        <img src="images/flags/espana.png" alt="Español">
+                    </button>
+                    <button class="lang-btn" data-lang="en">
+                        <img src="images/flags/reino-unido.png" alt="English">
+                    </button>
+                    <button class="lang-btn" data-lang="ca">
+                        <img src="images/flags/catalunya.png" alt="Català">
+                    </button>
+                </div>
+            </div>
+        </div>
+    </header>
+    <section class="banner">
+        <img src="images/banner.jpg" alt="La Cachapera Banner">
+    </section>
+    <nav class="categories-nav">
+        <div class="categories-container" id="categories-nav"></div>
+    </nav>
+    <main class="main-content">
+        <section class="recommendations-section" id="recommendations">
+            <h2 class="section-title" data-translate="recomendados">Recomendados</h2>
+            <div class="products-grid" id="recommendations-grid"></div>
+        </section>
+        <div id="categories-content"></div>
+    </main>
+    <div class="modal" id="product-modal">
+        <div class="modal-content">
+            <button class="modal-close" id="modal-close">&times;</button>
+            <div class="modal-body" id="modal-body"></div>
+        </div>
+    </div>
+    <button class="scroll-top" id="scroll-top">
+        <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 4l-8 8h5v8h6v-8h5z"/>
+        </svg>
+    </button>
+    <footer class="footer">
+        <p>&copy; 2024 La Cachapera - Todos los derechos reservados</p>
+    </footer>
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,5585 @@
+[
+	{
+	  "id": "entrantes-1",
+	  "name": {
+		"es": "Tequeños Tradicionales",
+		"en": "Traditional Tequeños",
+		"ca": "Tequeños Tradicionals"
+	  },
+	  "price": 7.5,
+	  "description": {
+		"es": "Deditos de queso fresco envueltos en una fina masa de hojaldre (ración de 5 Uds)",
+		"en": "Fresh cheese fingers wrapped in a delicate puff pastry, served with 'melao de papelón' (unrefined brown sugar cane) (portion of 5 units)",
+		"ca": "Dedits de formatge fresc embolicats en una fina massa de pasta de full (ració de 5 Uds)"
+	  },
+	  "category": {
+		"es": "entrantes",
+		"en": "starters",
+		"ca": "entrants"
+	  },
+	  "image": "https://images.lacachapera.es/entrantes/tequenos-tradicionales.webp",
+	  "allergens": [
+		"gluten",
+		"lacteos",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": true
+	  }
+	},
+	{
+		"id": "navidad-1",
+		"name": {
+		  "es": "Plato Navideño",
+		  "en": "Christmas plate",
+		  "ca": "Plat navidè"
+		},
+		"price": 26,
+		"category": {
+		  "es": "navidad",
+		  "en": "christmas",
+		  "ca": "navitat"
+		},
+		"image": "https://images.lacachapera.es/navidad/plato-navideno.webp",
+		"description": {
+			"es": "Plato navideño con Hallaca, Pernil, Ensalada de Gallina y rodajas de pan de jamon.",
+			"en": "Christmas plate with Hallaca, Pork, Chicken Salad and ham bread.",
+			"ca": "Plat navidè amb Hallaca, Pernil, Ensalada de gallina i pa de bacó."
+		},
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": false,
+		  "poblenou": false,
+		  "sueca": false,
+		  "ferias": false
+		}
+	  },
+	{
+	  "id": "entrantes-2",
+	  "name": {
+		"es": "Tequeyoyos",
+		"en": "Tequeyoyos",
+		"ca": "Tequeyoyos"
+	  },
+	  "price": 7.5,
+	  "description": {
+		"es": "Deditos de queso fresco envueltos en una fina masa de tajadas (rebanadas de plátano macho maduro frita)(ración de 5 Uds)",
+		"en": "Fresh cheese fingers wrapped in a tajadas (thin ripe plantain dough) (portion of 5 units)",
+		"ca": "Dedits de formatge fresc embolicats en una fina massa de tajadas (plàtan mascle madur) (ració de 5 Uds)"
+	  },
+	  "category": {
+		"es": "entrantes",
+		"en": "starters",
+		"ca": "entrants"
+	  },
+	  "image": "https://images.lacachapera.es/entrantes/tequeyoyos.webp",
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "sauce": [
+		"nata"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": true
+	  }
+	},
+	{
+	  "id": "entrantes-3",
+	  "name": {
+		"es": "Tequechapas",
+		"en": "Tequechapas",
+		"ca": "Tequechapas"
+	  },
+	  "price": 7.5,
+	  "description": {
+		"es": "Deditos de queso fresco envueltos en una fina masa de maíz crujiente (ración de 5 Uds)",
+		"en": "Fresh cheese fingers wrapped in a crispy corn dough (portion of 5 units)",
+		"ca": "Dedits de formatge fresc embolicats en una fina massa de blat de moro cruixent (ració de 5 Uds)"
+	  },
+	  "category": {
+		"es": "entrantes",
+		"en": "starters",
+		"ca": "entrants"
+	  },
+	  "image": "https://images.lacachapera.es/entrantes/tequechapas.webp",
+	  "allergens": [
+		"soja",
+		"lacteos",
+		"mostaza"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": true
+	  }
+	},
+	{
+	  "id": "entrantes-4",
+	  "name": {
+		"es": "Mini Arepitas de Chicharrón",
+		"en": "Mini Pork Crackling Arepas",
+		"ca": "Mini Arepitas de Chicharrón"
+	  },
+	  "price": 7.25,
+	  "description": {
+		"es": "Elaboradas con masa de maíz, amasadas con chicharrón (cortezas de cerdo) (ración de 5 Uds)",
+		"en": "Made with corn dough, kneaded with pork rinds (portion of 5 units)",
+		"ca": "Elaborades amb massa de blat de moro, pastades amb chicharrón (corteses de porc) (ració de 5 Uds)"
+	  },
+	  "category": {
+		"es": "entrantes",
+		"en": "starters",
+		"ca": "entrants"
+	  },
+	  "image": "https://images.lacachapera.es/entrantes/mini-arepitas-de-chicharron.webp",
+	  "sauce": [
+		"nata"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "entrantes-5",
+	  "name": {
+		"es": "Yuquitas Bravas",
+		"en": "Spicy Cassava Bites",
+		"ca": "Yuquitas Bravas"
+	  },
+	  "price": 7,
+	  "description": {
+		"es": "Palitos de yuca frita crujientes, acompañados de salsa brava de la casa y salsa tártara al estilo venezolana",
+		"en": "Crispy fried cassava sticks, accompanied by house spicy sauce and Venezuelan style tartar sauce",
+		"ca": "Palitos de yuca frita cruixents, acompanyats de salsa brava de la casa i salsa tàrtara a l'estil veneçolana"
+	  },
+	  "category": {
+		"es": "entrantes",
+		"en": "starters",
+		"ca": "entrants"
+	  },
+	  "image": "https://images.lacachapera.es/entrantes/yuquitas-bravas.webp",
+	  "sauce": [
+		"brava",
+		"tartara"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "entrantes-6",
+	  "name": {
+		"es": "Cachinachos",
+		"en": "Cachinachos",
+		"ca": "Cachinachos"
+	  },
+	  "price": 10,
+	  "description": {
+		"es": "Deliciosos triangulitos de cachapa frita, chilli, nata, guacamole y queso Chedar.",
+		"en": "Delicious fried cachapa triangles, chili, sour cream, guacamole, and Cheddar cheese.",
+		"ca": "Deliciosos triangulits de cachapa frita, chilli, nata, guacamole i formagla Chedar."
+	  },
+	  "category": {
+		"es": "entrantes",
+		"en": "starters",
+		"ca": "entrants"
+	  },
+	  "image": "https://images.lacachapera.es/entrantes/cachinachos-100.webp",
+	  "allergens": [
+		"lacteos",
+		"huevos"
+	  ],
+	  "sauce": [
+		"chilli",
+		"nata",
+		"guacamole",
+		"cheddar",
+		"caraotas"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "entrantes-7",
+	  "name": {
+		"es": "Cachinachos Vegetarianos",
+		"en": "Vegetarian Cachinachos",
+		"ca": "Cachinachos Vegetarians"
+	  },
+	  "price": 10,
+	  "description": {
+		"es": "Deliciosos triangulitos de cachapa frita, caraotas (alubias negras), nata, guacamole y queso Chedar.",
+		"en": "Delicious fried cachapa triangles, caraotas (black beans), sour cream, guacamole, and Cheddar cheese.",
+		"ca": "Deliciosos triangulits de cachapa frita, caraotas (mongetes negres), nata, guacamole i formagla Chedar."
+	  },
+	  "category": {
+		"es": "entrantes",
+		"en": "starters",
+		"ca": "entrants"
+	  },
+	  "image": "https://images.lacachapera.es/entrantes/cachinachos-vegetarianos-100.webp",
+	  "allergens": [
+		"lacteos",
+		"huevos"
+	  ],
+	  "sauce": [
+		"nata",
+		"guacamole",
+		"cheddar",
+		"caraotas"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "entrantes-8",
+	  "name": {
+		"es": "Tostones Venezolanos (Mini Patacones)",
+		"en": "Venezuelan Tostones (Mini Patacones)",
+		"ca": "Tostons Veneçolans (Mini Patacones)"
+	  },
+	  "price": 8.95,
+	  "description": {
+		"es": "Rueditas de plátano macho crujientes, servidas con pollo mechado (pollo guisado deshilachado) ó carne mechada (ternera deshilachada estofada) con topping de queso blanco rallado (ración de 3 Uds del mismo relleno)",
+		"en": "Crispy plantain wheels, served with shredded chicken stew or shredded beef stew, topped with grated white cheese (portion of 3 units of the same filling)",
+		"ca": "Ruedites de plàtan mascle cruixents, servides amb pollastre enxampat (pollastre guisat desglaçat) o carn entatxonada (ternera estofada desglaçada) amb topping de formatge blanc ratllat (ració de 3 Uds del mateix farcit)"
+	  },
+	  "category": {
+		"es": "entrantes",
+		"en": "starters",
+		"ca": "entrants"
+	  },
+	  "image": "https://images.lacachapera.es/entrantes/tostones-venezolanos-mini-patacones-de-carne.webp",
+	  "allergens": {
+		"carne mechada": [
+		  "dioxido-de-azufre-y-sulfitos",
+		  "soja",
+		  "lacteos",
+		  "mostaza"
+		],
+		"pollo": [
+		  "dioxido-de-azufre-y-sulfitos",
+		  "soja",
+		  "lacteos",
+		  "mostaza"
+		]
+	  },
+	  "sauce": [
+		"tartara",
+		"ketchup"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "entrantes-9",
+	  "name": {
+		"es": "Tajadas con Queso",
+		"en": "Fried Plantains with Cheese",
+		"ca": "Ratllades amb Formadissa"
+	  },
+	  "price": 7.5,
+	  "description": {
+		"es": "Tajadas (rebanadas de plátano macho maduro frita), servidas con topping de queso llanero venezolano rallado (ración de aproximadamente 6 tajadas)",
+		"en": "Tajadas (Fried ripe plantain slices), served with a topping of grated Venezuelan \"queso llanero\" (portion of approximately 6 slices)",
+		"ca": "Tajadas (Llotxes de plàtan mascle madur fregit), servides amb topping de formatge planer veneçolà ratllat (ració d'aproximadament 6 ratllades)"
+	  },
+	  "category": {
+		"es": "entrantes",
+		"en": "starters",
+		"ca": "entrants"
+	  },
+	  "image": "https://images.lacachapera.es/entrantes/tajadas-con-queso.webp",
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "sauce": [
+		"nata"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "entrantes-10",
+	  "name": {
+		"es": "Mini Pastelitos Maracuchos",
+		"en": "Mini Pastelitos from Maracaibo",
+		"ca": "Mini Pastissets Maracuchos"
+	  },
+	  "price": 8.25,
+	  "description": {
+		"es": "Elaborados con masa de hojaldre, disponibles en 4 rellenos: carne molida (100% ternera picada) ó pollo mechado (pollo guisado deshilachado), papa con queso (patatas con queso fresco fundido) ó veganos (guiso de garbanzos) (ración - 5 Uds del mismo relleno)",
+		"en": "Made with puff pastry, available in 4 fillings: ground beef (100% minced beef) or shredded chicken stew, potato with cheese (potatoes with melted fresh cheese) or vegan (chickpea stew) (portion - 5 units of the same filling)",
+		"ca": "Elaborats amb massa de pasta de full, disponibles en 4 farcits: carn mòlta (100% vedella picada) o pollastre encallat (pollastre guisat desglaçat), papa amb formatge (patates amb formatge fresc fos) o vegans (pèsol de cigrons) (ració - 5 Uds del mateix farcit)"
+	  },
+	  "category": {
+		"es": "entrantes",
+		"en": "starters",
+		"ca": "entrants"
+	  },
+	  "image": "https://images.lacachapera.es/entrantes/mini-pastelitos-maracuchos-veganos.webp",
+	  "allergens": {
+		"carne": [
+		  "gluten",
+		  "apio",
+		  "dioxido-de-azufre-y-sulfitos",
+		  "soja",
+		  "mostaza",
+		  "granos-de-sesamo"
+		],
+		"pollo": [
+		  "gluten",
+		  "dioxido-de-azufre-y-sulfitos",
+		  "soja",
+		  "mostaza"
+		],
+		"queso con papa": [
+		  "gluten",
+		  "dioxido-de-azufre-y-sulfitos",
+		  "soja",
+		  "lacteos",
+		  "mostaza"
+		],
+		"veganos": [
+		  "gluten",
+		  "dioxido-de-azufre-y-sulfitos",
+		  "soja",
+		  "mostaza",
+		  "granos-de-sesamo"
+		]
+	  },
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": false,
+		"poblenou": true,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "entrantes-11",
+	  "name": {
+		"es": "Mini Empanadas Venezolanas",
+		"en": "Mini Venezuelan Empanadas",
+		"ca": "Mini Empanadas Veneçolanes"
+	  },
+	  "price": 8.25,
+	  "description": {
+		"es": "Súper crujientes, de masa maíz, disponibles en 4 rellenos: carne molida  ó pollo mechado (pollo guisado deshilachado), queso llanero (queso fresco) ó caraotas (alubias negras) (ración - 5 Uds del mismo relleno)",
+		"en": "Super crispy, made of corn dough, available in 4 fillings: meatloaf or shredded chicken stew, \"queso llanero\" (fresh cheese) or black beans (vegan option) (portion - 5 units of the same filling)",
+		"ca": "Súper cruixents, de massa blat de moro, disponibles en 4 farcits: carn molida  o pollastre enxampat (pollastre guisat desglaçat), formatge planer (formatge fresc) òstum caraotas (al·lèrbies negres) (ració - 5 Uds del mateix farcit)"
+	  },
+	  "category": {
+		"es": "entrantes",
+		"en": "starters",
+		"ca": "entrants"
+	  },
+	  "image": "https://images.lacachapera.es/entrantes/mini-empanadas-venezolanas-de-carne.webp",
+	"allergens": {
+		"carne molida": [
+			"apio",
+			"dioxido-de-azufre-y-sulfitos",
+			"soja",
+			"mostaza"
+		],
+		"pollo": [
+		  "dioxido-de-azufre-y-sulfitos",
+		  "soja",
+		  "mostaza"
+		],
+		"queso": [
+		  "dioxido-de-azufre-y-sulfitos",
+		  "soja",
+		  "lacteos",
+		  "mostaza"
+		],
+		"caraotas": [
+		  "dioxido-de-azufre-y-sulfitos",
+		  "soja",
+		  "mostaza"
+		]
+	  },
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "desayunos-1",
+	  "name": {
+		"es": "Empanada de Pabellón",
+		"en": "Pabellón Empanada",
+		"ca": "Empanada de Pabellón"
+	  },
+	  "price": 4,
+	  "description": {
+		"es": "Una deliciosa empanada rellena con los ingredientes tradicionales del plato venezolano pabellón: carne mechada (ternera deshilachada estofada), caraotas (alubias negras), tajadas (rebanadas de plátano macho maduro frito) y queso.",
+		"en": "A delicious empanada filled with the traditional ingredients of the Venezuelan dish \"pabellón\": shredded beef, black beans, tajadas (fried plantain slices), and cheese.",
+		"ca": "Una deliciosa empanada farcida amb els ingredients tradicionals del plat veneçolà pabellón: carn estofada, mongetes negres, plàtan a rodanxes i formatge."
+	  },
+	  "category": {
+		"es": "desayunos",
+		"en": "breakfast",
+		"ca": "esmorzars"
+	  },
+	  "image": "https://images.lacachapera.es/desayunos/empanada-de-pabellon.webp",
+	  "allergens": [
+		"apio",
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": false,
+		"poblenou": true,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "desayunos-2",
+	  "name": {
+		"es": "Empanada de Carne Mechada",
+		"en": "Shredded Beef Empanada",
+		"ca": "Empanada de Carn Mechada"
+	  },
+	  "price": 4,
+	  "description": {
+		"es": "Crujiente por fuera y jugosa por dentro, esta empanada está rellena con tierna carne mechada al estilo venezolano (ternera deshilachada estofada).",
+		"en": "Crispy on the outside and juicy on the inside, this empanada is filled with tender Venezuelan-style shredded beef (stewed shredded beef).",
+		"ca": "Cruixent per fora i sucosa per dins, aquesta empanada està farcida amb tendra carn meixada a l'estil veneçolà (vedella desfilada estofada)."
+	  },
+	  "category": {
+		"es": "desayunos",
+		"en": "breakfast",
+		"ca": "esmorzars"
+	  },
+	  "image": "https://images.lacachapera.es/desayunos/empanada-de-mechada.webp",
+	  "allergens": [
+		"apio",
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"mostaza"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": false,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "desayunos-3",
+	  "name": {
+		"es": "Empanada de Cazón",
+		"en": "Cazon Empanada (Shark-Stuffed)",
+		"ca": "Empanada de Cassó"
+	  },
+	  "price": 4,
+	  "description": {
+		"es": "Para los amantes del mar, una empanada rellena con cazón sazonado y desmenuzado, una especialidad costeña.",
+		"en": "For seafood lovers, an empanada filled with seasoned and crumbled dogfish, a coastal specialty.",
+		"ca": "Per als amants del mar, una empanada farcida amb cassó adobat i esmicolat, una especialitat costanera."
+	  },
+	  "category": {
+		"es": "desayunos",
+		"en": "breakfast",
+		"ca": "esmorzars"
+	  },
+	  "image": "https://images.lacachapera.es/desayunos/empanada-de-cazon.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"mostaza"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": false,
+		"poblenou": true,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "desayunos-4",
+	  "name": {
+		"es": "Empanada de Carne Molida",
+		"en": "Ground Beef Empanada",
+		"ca": "Empanada de Carn Picada"
+	  },
+	  "price": 4,
+	  "description": {
+		"es": "Empanada rellena con sabrosa carne molida, cocida a fuego lento y aderezada con especias.",
+		"en": "Empanada filled with tasty slow-cooked ground beef, seasoned with spices.",
+		"ca": "Empanada farcida amb saborosa carn picada, cuinada a foc lent i adobada amb espècies"
+	  },
+	  "category": {
+		"es": "desayunos",
+		"en": "breakfast",
+		"ca": "esmorzars"
+	  },
+	  "image": "https://images.lacachapera.es/desayunos/empanada-de-carne-molida.webp",
+	  "allergens": [
+		"apio",
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"mostaza"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": false,
+		"poblenou": true,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "desayunos-5",
+	  "name": {
+		"es": "Empanada de Queso",
+		"en": "Cheese Empanada",
+		"ca": "Empanada de Formatge"
+	  },
+	  "price": 3.4,
+	  "description": {
+		"es": "Perfecta para los amantes del queso. Una empanada rellena con queso derretido que se extiende con cada mordida.",
+		"en": "Perfect for cheese lovers. An empanada filled with melting cheese that stretches with every bite.",
+		"ca": "Perfecta per als amants del formatge. Una empanada farcida amb formatge fos que s'estén amb cada mossegada."
+	  },
+	  "category": {
+		"es": "desayunos",
+		"en": "breakfast",
+		"ca": "esmorzars"
+	  },
+	  "image": "https://images.lacachapera.es/desayunos/empanada-de-queso.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": false,
+		"poblenou": true,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "desayunos-6",
+	  "name": {
+		"es": "Empanada de Pollo",
+		"en": "Chicken Empanada",
+		"ca": "Empanada de Pollastre"
+	  },
+	  "price": 4,
+	  "description": {
+		"es": "Empanada rellena con pollo guisado, sazonado con especias y hierbas para un sabor inolvidable.",
+		"en": "Empanada filled with seasoned stewed chicken, seasoned with spices and herbs for an unforgettable flavor.",
+		"ca": "Empanada farcida amb pollastre estofat, adobat amb espècies i herbes per a un sabor inoblidable."
+	  },
+	  "category": {
+		"es": "desayunos",
+		"en": "breakfast",
+		"ca": "esmorzars"
+	  },
+	  "image": "https://images.lacachapera.es/desayunos/empanada-de-pollo.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"mostaza"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": false,
+		"poblenou": true,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "desayunos-7",
+	  "name": {
+		"es": "Empanada de Caraotas",
+		"en": "Black Bean Empanada",
+		"ca": "Empanada de Mongetes Negres"
+	  },
+	  "price": 3.4,
+	  "description": {
+		"es": "Una combinación perfecta de caraotas (alubias negras) sazonadas envueltas en una masa dorada y crujiente.",
+		"en": "A perfect combination of caraotas (seasoned black beans) wrapped in a golden and crispy dough.",
+		"ca": "Una combinació perfecta de caraotas (mongetes negres) adobades envoltades en una massa daurada i cruixent."
+	  },
+	  "category": {
+		"es": "desayunos",
+		"en": "breakfast",
+		"ca": "esmorzars"
+	  },
+	  "image": "https://images.lacachapera.es/desayunos/empanada-de-caraotas.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"mostaza"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": false,
+		"poblenou": true,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "desayunos-8",
+	  "name": {
+		"es": "Empanada de Domino",
+		"en": "Domino Empanada (Black beans and white cheese)",
+		"ca": "Empanada de Domino"
+	  },
+	  "price": 3.4,
+	  "description": {
+		"es": "Una combinación clásica de queso blanco y caraotas (alubias negras), haciendo honor a su nombre inspirado en las fichas de dominó.",
+		"en": "A classic combination of white cheese and caraotas (black beans), honoring its name inspired by domino chips.",
+		"ca": "Una combinació clàssica de formatge blanc i caraotas (mongetes negres), fent honor al seu nom inspirat en les fitxes de dominó"
+	  },
+	  "category": {
+		"es": "desayunos",
+		"en": "breakfast",
+		"ca": "esmorzars"
+	  },
+	  "image": "https://images.lacachapera.es/desayunos/empanada-domino.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "desayunos-9",
+	  "name": {
+		"es": "Empanada de Tajada con Queso",
+		"en": "Plantain and Cheese Empanada",
+		"ca": "Empanada de Rodanxes de Plàtan amb Formatge"
+	  },
+	  "price": 3.5,
+	  "description": {
+		"es": "Un giro dulce y salado, esta empanada combina tajadas (rebanadas de plátano macho maduro frito) con queso, creando un sabor irresistiblemente bueno.",
+		"en": "A sweet and savory twist, this empanada combines tajadas (fried slices of ripe plantain) with cheese, creating an irresistibly good flavor",
+		"ca": "Una volta dolça i salada, aquesta empanada combina tajades (llanxes de plàtan macho madur fregit) amb formatge, creant un sabor irresistiblement bo"
+	  },
+	  "category": {
+		"es": "desayunos",
+		"en": "breakfast",
+		"ca": "esmorzars"
+	  },
+	  "image": "https://images.lacachapera.es/desayunos/empanada-de-tajada-queso.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "desayunos-10",
+	  "name": {
+		"es": "Cachito de Jamón y Bacon",
+		"en": "Ham and Bacon Cachito",
+		"ca": "Cachito de Pernil i Bacó"
+	  },
+	  "price": 4.25,
+	  "description": {
+		"es": "Un pan tierno y ligeramente dulce relleno con jamón y trocitos de bacon crujiente, el desayuno perfecto para comenzar el día.",
+		"en": "A soft and slightly sweet bread filled with ham and crispy bacon bits, the perfect breakfast to start the day.",
+		"ca": "Un pa tendre i lleugerament dolç farcit amb pernil i trossos de bacó cruixent, l'esmorzar perfecte per començar el dia."
+	  },
+	  "category": {
+		"es": "desayunos",
+		"en": "breakfast",
+		"ca": "esmorzars"
+	  },
+	  "image": "https://images.lacachapera.es/desayunos/cachito-de-jamon-bacon.webp",
+	  "allergens": [
+		"gluten",
+		"lacteos",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "desayunos-11",
+	  "name": {
+		"es": "Cachito de Jamón/Queso Crema",
+		"en": "Ham and Cream Cheese Cachito",
+		"ca": "Cachito de Pernil/Formatge Cremós"
+	  },
+	  "price": 4.25,
+	  "description": {
+		"es": "El clásico cachito de jamón elevado con la adición de suave y cremoso queso crema.",
+		"en": "The classic ham \"cachito\" elevated with the addition of soft and creamy cream cheese.",
+		"ca": "El clàssic cachito de pernil elevat amb l'addició de suau i cremós formatge cremós."
+	  },
+	  "category": {
+		"es": "desayunos",
+		"en": "breakfast",
+		"ca": "esmorzars"
+	  },
+	  "image": "https://images.lacachapera.es/desayunos/cachito-jamon-queso-crema.webp",
+	  "allergens": [
+		"gluten",
+		"lacteos",
+		"granos-de-sesamo",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cachapas-1",
+	  "name": {
+		"es": "Cachapa Soltera",
+		"en": "Single Cachapa",
+		"ca": "Cachapa Soltera"
+	  },
+	  "price": 6,
+	  "description": {
+		"es": "Prueba la cachapa venezolana en su forma más pura: una masa suave de maíz dulce, cocinada a la perfección, sin queso, destacando la dulzura y textura auténtica del maíz.",
+		"en": "Try the Venezuelan cachapa in its purest form: a smooth sweet corn dough, perfectly cooked, without cheese, highlighting the authentic sweetness and texture of the corn.",
+		"ca": "Prova la cachapa veneçolana en la seva forma més pura: una massa suau de blat de moro dolç, cuinada a la perfecció, sense formatge, salientant la dolçor i textura autèntica del blat de moro."
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "allergens": [
+		"lacteos",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cachapas-2",
+	  "name": {
+		"es": "Cachapa Tradicional",
+		"en": "Traditional Cachapa",
+		"ca": "Cachapa Tradicional"
+	  },
+	  "price": 11,
+	  "description": {
+		"es": "Disfruta de una auténtica cachapa venezolana, hecha con masa de maíz dulce y rellena del clásico y suave queso de mano que se funde a la perfección, ofreciendo una experiencia culinaria inigualable.",
+		"en": "Enjoy an authentic Venezuelan cachapa, made with sweet corn dough and filled with the classic and soft \"queso de mano\" that melts perfectly, offering an unparalleled culinary experience.",
+		"ca": "Gaudeix d'una autèntica cachapa veneçolana, feta amb massa de blat de moro dolç i farcida del clàssic i suau formatge de mà que es fon a la perfecció, oferint una experiència culinària inigualable."
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-tradicional.webp",
+	  "imageSmall": "https://images.lacachapera.es/cachapas/cachapa-tradicional.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": true
+	  }
+	},
+	{
+	  "id": "cachapas-3",
+	  "name": {
+		"es": "Cachapa Doble Queso",
+		"en": "Double Hand Cheese Cachapa",
+		"ca": "Cachapa Doble Queso"
+	  },
+	  "price": 13.25,
+	  "description": {
+		"es": "Para los amantes del queso, presentamos nuestra cachapa tradicional, pero con el doble de queso de mano. Un manjar que deleitará tu paladar con su generosa porción de queso fundido entre la masa tierna y dulce de maíz.",
+		"en": "For cheese lovers, we present our traditional cachapa, but with double the \"queso de mano\". A delicacy that will delight your palate with its generous portion of melted cheese between the tender and sweet corn dough.",
+		"ca": "Per als amants del formatge, presentem la nostra cachapa tradicional, però amb el doble de formatge de mà. Un manjar que delectarà el teu paladar amb la seva generosa porció de formatge fos entre la massa tendra i dolça de blat de moro."
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-doble-queso.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": true
+	  }
+	},
+	{
+	  "id": "cachapas-4",
+	  "name": {
+		"es": "Cachapa Mixta Maracucha",
+		"en": "Mixed Maracucha Cachapa",
+		"ca": "Cachapa Mixta Maracucha"
+	  },
+	  "price": 13.65,
+	  "description": {
+		"es": "Rellena de queso mano, bacon (tocineta) con topping de queso cheddar fundido (cheezwhiz), queso palmizulia rallado (queso blanco fresco), nata criolla (sour cream), queso de año (queso maduro en polvo)",
+		"en": "Filled with \"queso de mano\", bacon with a topping of melted cheddar cheese, grated \"queso palmizulia\" (fresh white cheese), Creole sour cream, aged cheese (mature cheese powder).",
+		"ca": "Farcida de formatge de mà, bacó (tocineta) amb cobertura de formatge cheddar fos (cheezwhiz), formatge palmizulia ratllat (formatge blanc fresc), nata criolla (sour cream), formatge d'any (formatge madurat en pols)"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-maracucha.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cachapas-5",
+	  "name": {
+		"es": "Cachapa Mixta del Junquito",
+		"en": "Mixed Junquito Cachapa",
+		"ca": "Cachapa Mixta del Junquito"
+	  },
+	  "price": 14.5,
+	  "description": {
+		"es": "Rellena de queso de mano, acompañada en un lado con dados de cerdo frito crujiente con topping de salsa tártara de la casa (mayonesa de ajo y cilantro)",
+		"en": "Filled with \"queso de mano\", accompanied on one side with crispy fried pork cubes with a topping of house tartar sauce (garlic and cilantro mayo).",
+		"ca": "Farcida de formatge de mà, acompanyada d'un costat amb daus de porc fregit cruixent amb cobertura de salsa tártara de la casa (maionesa d'all i coriandre)"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-junquito.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": true
+	  }
+	},
+	{
+	  "id": "cachapas-6",
+	  "name": {
+		"es": "Cachapa Mixta Llanera",
+		"en": "Mixed Llanera Cachapa",
+		"ca": "Cachapa Mixta Llanera"
+	  },
+	  "price": 18.5,
+	  "description": {
+		"es": "Rellena con queso de mano, una jugosa carne llanera a la parrilla/barbacoa y con queso llanero asado. Un viaje culinario a los llanos venezolanos.",
+		"en": "Filled with \"queso de mano\", a juicy \"llanera\" grilled beef, and grilled \"queso llanero\". A culinary journey to the Venezuelan plains.",
+		"ca": "Farcida amb formatge de mà, una sucosa carn llanera a la graella/barbacoa i amb formatge llanero rostit. Un viatge culinari als plans veneçolans"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-llanera.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"lacteos",
+		"huevos"
+	  ],
+	  "sauce": [
+		"guasacaca"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": true
+	  }
+	},
+	{
+	  "id": "cachapas-7",
+	  "name": {
+		"es": "Cachapa Mixta Mechada",
+		"en": "Mixed Shredded Meat Cachapa",
+		"ca": "Cachapa Mixta Mechada"
+	  },
+	  "price": 13.95,
+	  "description": {
+		"es": "Rellena con carne mechada (ternera deshilachada estofada) y queso de mano",
+		"en": "Filled with shredded beef (stewed shredded beef) and \"queso de mano\".",
+		"ca": "Farcida amb carn estofada desfeta (vedella estofada desfilada) i formatge de mà"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-mechada.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": true
+	  }
+	},
+	{
+	  "id": "cachapas-8",
+	  "name": {
+		"es": "Cachapa Mixta Caripe",
+		"en": "Mixed Caripe Cachapa",
+		"ca": "Cachapa Mixta Caripe"
+	  },
+	  "price": 16.25,
+	  "description": {
+		"es": "Rellena de queso mano, tajadas (rebanadas de plátano macho maduro frito), carne mechada (ternera deshilachada estofada), aguacate fresco, queso llanero a la plancha",
+		"en": "Filled with \"queso de mano\" (hand cheese), tajadas (fried slices of ripe plantain), shredded beef (stewed shredded beef), fresh avocado, grilled llanero cheese.",
+		"ca": "Farçida de \"queso de mano\" (formatge de mà), tajadas (llanxes de plàtan macho madur fregit), carn meixada (vedella desfilada estofada), alvocat fresc, formatge llanero a la planxa."
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-caripe.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cachapas-9",
+	  "name": {
+		"es": "Cachapa Mixta Reina Pepiada",
+		"en": "Mixed Reina Pepiada Cachapa (Chicken and avocado)",
+		"ca": "Cachapa Mixta Reina Pepiada"
+	  },
+	  "price": 13.5,
+	  "description": {
+		"es": "Rellena de reina pepiada (ensaladilla de pollo y aguacate) acompañada de queso de mano",
+		"en": "Filled with \"reina pepiada\" (chicken and avocado salad) accompanied by \"queso de mano\".",
+		"ca": "Farcida de \"reina pepiada\" (amanida de pollastre i alvocat) acompanyada de \"queso de mano\" formatge de mà"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-reina-pepiada.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": true
+	  }
+	},
+	{
+	  "id": "cachapas-10",
+	  "name": {
+		"es": "Cachapa Mixta Uchire",
+		"en": "Mixed Uchire Cachapa",
+		"ca": "Cachapa Mixta Uchire"
+	  },
+	  "price": 14,
+	  "description": {
+		"es": "Rellena con queso de mano, reina pepiada (ensaladilla de pollo y aguacate), aguacate fresco y tajadas (rebanadas de plátano macho maduro frito).",
+		"en": "Filled with \"queso de mano\", \"reina pepiada\" (chicken and avocado salad), fresh avocado and fried plantain slices.",
+		"ca": "Farcida amb \"queso de mano\" (formatge de mà), reina pepiada (amanida de pollastre i alvocat), alvocat fresc i rodanxes"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-uchire.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cachapas-11",
+	  "name": {
+		"es": "Cachapa Mixta Mitad y Mitad",
+		"en": "Half and Half Mixed Cachapa",
+		"ca": "Cachapa Mixta Mitad y Mitad"
+	  },
+	  "price": 13.95,
+	  "description": {
+		"es": "Rellena la mitad de carne mechada (ternera deshilachada estofada) y la otra mitad de reina pepiada (ensaladilla de pollo y aguacate) y queso de mano",
+		"en": "Half-filled with shredded beef (stewed shredded beef) and the other half with \"reina pepiada\" (chicken with avocado) and \"queso de mano\".",
+		"ca": "Farcida la meitat amb carn estofada desfeta (vedella estofada desfilada) i l'altra meitat amb reina pepiada (pollastre amb alvocat) i formatge de mà"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-mitad-y-mitad.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": true
+	  }
+	},
+	{
+	  "id": "cachapas-12",
+	  "name": {
+		"es": "Cachapa Mixta de Pollo Mechado",
+		"en": "Mixed Shredded Chicken Cachapa",
+		"ca": "Cachapa Mixta de Pollo Mechado"
+	  },
+	  "price": 13.25,
+	  "description": {
+		"es": "Rellena de pollo guisado de deshilachado y queso de mano",
+		"en": "Filled with shredded chicken stew and \"queso de mano\".",
+		"ca": "Farcida de pollastre estofat desfilat i \"queso de mano\" (formatge de mà)"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-pollo-mechado.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cachapas-13",
+	  "name": {
+		"es": "Cachapa Mixta Carora",
+		"en": "Mixed Carora Cachapa",
+		"ca": "Cachapa Mixta Carora"
+	  },
+	  "price": 14,
+	  "description": {
+		"es": "Rellena con queso de mano, pollo guisado, tajadas (rebanadas de plátano macho maduro frito) y aguacate fresco",
+		"en": "Filled with \"queso de mano\", stewed chicken, fried plantain slices and fresh avocado.",
+		"ca": "Farcida amb \"queso de mano\" (formatge de mà), pollastre estofat, rodanxes i alvocat fresc"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-carora.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cachapas-14",
+	  "name": {
+		"es": "Cachapa Mixta Orinoco - Caroní",
+		"en": "Mixed Orinoco-Caroní Cachapa",
+		"ca": "Cachapa Mixta Orinoco - Caroní"
+	  },
+	  "price": 13.95,
+	  "description": {
+		"es": "Rellena la mitad con pollo mechado (pollo guisado deshilachado) y la otra mitad de carne mechada (ternera deshilachada estofada) y queso de mano",
+		"en": "Half-filled with shredded chicken (stewed shredded chicken) and the other half with shredded beef (stewed shredded beef) and \"queso de mano\".",
+		"ca": "Farcida la meitat amb pollastre estofat desfilat i l'altra meitat amb carn estofada desfeta (vedella estofada desfilada) i formatge de mà"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-orinoco-caroni.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cachapas-15",
+	  "name": {
+		"es": "Cachapa Mixta de Pabellón Criollo",
+		"en": "Mixed Pabellón Cachapa",
+		"ca": "Cachapa Mixta de Pabellón Criollo"
+	  },
+	  "price": 16,
+	  "description": {
+		"es": "Rellena de carne mechada (ternera deshilachada estofada), caraotas (alubias negras), tajadas (rebanadas de plátano macho maduro frito) y queso de mano",
+		"en": "Filled with shredded beef (stewed shredded beef), caraotas (black beans), tajadas (fried slices of ripe plantain) and \"queso de mano\".",
+		"ca": "Farcida de carn estofada desfeta (vedella estofada desfilada), caraotas (mongetes negres), tajadas (llanxes de plàtan macho madur fregit) i formatge de mà"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-de-pabellon-criollo.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cachapas-16",
+	  "name": {
+		"es": "Cachapa Mixta de Pernil Horneado",
+		"en": "Baked Pork Cachapa",
+		"ca": "Cachapa Mixta de Pernil Horneado"
+	  },
+	  "price": 13.5,
+	  "description": {
+		"es": "Rellena de pernil de horneado (pulled pork) y queso de mano",
+		"en": "Filled with baked pulled pork and \"queso de mano\".",
+		"ca": "arcida de pernil rostit (pulled pork) i formatge de mà"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-pernil.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cachapas-17",
+	  "name": {
+		"es": "Cachapa Mixta Vegetariana",
+		"en": "Mixed Vegetarian Cachapa",
+		"ca": "Cachapa Mixta Vegetariana"
+	  },
+	  "price": 12.25,
+	  "description": {
+		"es": "Rellena de aguacate fresco, caraotas (alubias negras) y queso de mano",
+		"en": "Filled with fresh avocado, caraotas (black beans), and \"queso de mano\".",
+		"ca": "Farcida d'alvocat fresc, caraotas (mongetes negres) i formatge de mà"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-vegetariana.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cachapas-18",
+	  "name": {
+		"es": "Cachapa Mixta Cubiro",
+		"en": "Mixed Cubiro Cachapa",
+		"ca": "Cachapa Mixta Cubiro"
+	  },
+	  "price": 12.75,
+	  "description": {
+		"es": "Rellena de queso mano, caraotas (alubias negras), aguacate fresco, tajadas (rebanadas de plátano macho maduro frito)",
+		"en": "Filled with queso de mano, caraotas (black beans), fresh avocado, tajadas (fried slices of ripe plantain).",
+		"ca": "Farcida de queso de mano (formatge de mà), caraotas (mongetes negres), alvocat fresc, tajadas (llanxes de plàtan macho madur fregit)"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-cubiro.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cachapas-19",
+	  "name": {
+		"es": "Cachapa Mixta Dominó",
+		"en": "Mixed Domino Cachapa",
+		"ca": "Cachapa Mixta Dominó"
+	  },
+	  "price": 10.5,
+	  "description": {
+		"es": "Rellena de queso mano y nuestras deliciosas caraotas (alubias negras)",
+		"en": "Filled with \"queso de mano\" and our delicious black beans.",
+		"ca": "Farcida de formatge de mà i les nostres delicioses mongetes negres (fesols negres)"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-domino.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cachapas-20",
+	  "name": {
+		"es": "Cachapa Mixta Caraqueña",
+		"en": "Mixed Caraqueña Cachapa",
+		"ca": "Cachapa Mixta Caraqueña"
+	  },
+	  "price": 12,
+	  "description": {
+		"es": "Rellena de queso de mano y jamón dulce",
+		"en": "Filled with \"queso de mano\" and sweet ham.",
+		"ca": "Farcida de formatge de mà i pernil dolç"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-caraquena.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cachapas-21",
+	  "name": {
+		"es": "Cachapa Mixta Guara",
+		"en": "Mixed Guara Cachapa",
+		"ca": "Cachapa Mixta Guara"
+	  },
+	  "price": 13.25,
+	  "description": {
+		"es": "Deliciosa cachapa rellena con queso de mano y deliciosas tiras de pollo y ternera a la plancha, bañadas con una increíble salsa de bacon y queso azul.",
+		"en": "Delicious cachapa filled with \"queso de mano\" and delicious strips of grilled chicken and beef, bathed in an incredible bacon and blue cheese sauce.",
+		"ca": "Deliciosa cachapa farcida amb formatge de mà i delicioses tires de pollastre i vedella a la planxa, banyades amb una increïble salsa de bacó i formatge blau"
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "https://images.lacachapera.es/cachapas/cachapa-mixta-guara.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "sauce": [
+		"tartara"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+		"id": "cachapas-22",
+		"name": {
+		  "es": "Cachapa Mixta de la Pasión",
+		  "en": "Mixed Passion Cachapa",
+		  "ca": "Cachapa Mixta de la Pasión"
+		},
+		"price": 16.5,
+		"description": {
+		  "es": "Rellena de queso de mano acompañada por costillas de cerdo al BBQ de maracuyá",
+		  "en": "Filled with \"queso de mano\" accompanied by pork ribs grilled with maracuyá barbecue",
+		  "ca": "Farcida de formatge de mà acompañat de costelles de porc al BBQ de maracuyà"
+		},
+		"category": {
+		  "es": "cachapas",
+		  "en": "cachapas",
+		  "ca": "cachapas"
+		},
+		"image": "https://images.lacachapera.es/cachapas/cachapa-mixta-pasion.webp",
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": false,
+		  "poblenou": false,
+		  "sueca": false,
+		  "ferias": false
+		}
+	  },
+	{
+	  "id": "cachapas-23",
+	  "name": {
+		"es": "Cachapa Churuguara",
+		"en": "Cachapa Churuguara",
+		  "ca": "Cachapa Churuguara"
+		},
+		"price": 13,
+		"description": {
+		  "es": "Rellena de queso de mano, con un topping de queso estilo Churuguara rallado (queso fresco) y nata criolla (sour cream).",
+		  "en": "Filled with queso de mano, topped with grated Churuguara-style cheese (fresh cheese) and Venezuelan sour cream.",
+		  "ca": "Farcida de formatge de mà, amb un topping de formatge estil Churuguara ratllat (formatge fresc) i nata criolla (sour cream)."
+		},
+		"category": {
+		  "es": "cachapas",
+		  "en": "cachapas",
+		  "ca": "cachapas"
+		},
+		"image": "https://images.lacachapera.es/cachapas/Cachapera_churuga.webp",
+		"availability": {
+		  "general": true,
+		  "villarroel": true,
+		  "sagrada": true,
+		  "chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": true
+	  }
+	},
+	{
+	  "id": "cachapas-24",
+	  "name": {
+		"es": "Cachapa Agüita de Sapo",
+		"en": "Cachapa Agüita de Sapo",
+		"ca": "Cachapa Agüita de Sapo"
+	  },
+	  "price": 13,
+	  "description": {
+		"es": "Cachapitas crujientes rellenas de pernil de cerdo asado y queso frito, bañadas con el caldo de su cocción. Una reinterpretación de la tradicional receta maracucha, con un delicado toque dulzón y delicioso.",
+		"en": "Crispy cachapitas filled with roasted pork pernil and fried cheese, bathed in its cooking broth. A reinterpretation of the traditional Maracucha recipe, with a delicate sweet and delicious touch.",
+		"ca": "Cachapites cruixents farcides de pernil de porc rostit i formatge fregit, banyades amb el brou de la seva cocció. Una reinterpretació de la recepta maracucha tradicional, amb un delicat toc dolç i deliciós."
+	  },
+	  "category": {
+		"es": "cachapas",
+		"en": "cachapas",
+		"ca": "cachapas"
+	  },
+	  "image": "/images/cachapas/cachapa-aguita.jpg",
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepas-1",
+	  "name": {
+		"es": "Arepa Pelúa",
+		"en": "Arepa Pelúa",
+		"ca": "Arepa Pelúa"
+	  },
+	  "price": 9.5,
+	  "description": {
+		"es": "Deliciosa arepa rellena de carne mechada y queso amarillo. ¡Una combinación irresistible!",
+		"en": "Delicious arepa filled with shredded beef and yellow cheese. An irresistible combination!",
+		"ca": "Deliciosa arepa farcida de carn desfilada i formatge groc. Una combinació irresistible!"
+	  },
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepas"
+	  },
+	  "image": "https://images.lacachapera.es/arepas/arepa-pelua.webp",
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepas-2",
+	  "name": {
+		"es": "Arepa Sifrína",
+		"en": "Arepa Sifrína",
+		"ca": "Arepa Sifrína"
+	  },
+	  "price": 9.5,
+	  "description": {
+		"es": "Deliciosa arepa rellena de reina pepiada y queso amarillo. ¡Una delicia sofisticada!",
+		"en": "Delicious arepa filled with reina pepiada and yellow cheese. A sophisticated delight!",
+		"ca": "Deliciosa arepa farcida de reina pepiada i formatge groc. Una delícia sofisticada!"
+	  },
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepas"
+	  },
+	  "image": "https://images.lacachapera.es/arepas/arepa-sifrina.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepas-3",
+	  "name": {
+		"es": "Arepa Catira",
+		"en": "Arepa Catira",
+		"ca": "Arepa Catira"
+	  },
+	  "price": 9.5,
+	  "description": {
+		"es": "Sabrosa arepa rellena de pollo mechado y queso amarillo. ¡Una combinación deliciosa!",
+		"en": "Tasty arepa filled with shredded chicken and yellow cheese. A delicious combination!",
+		"ca": "Saborosa arepa farcida de pollastre desfilat i formatge groc. Una combinació deliciosa!"
+	  },
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepas"
+	  },
+	  "image": "https://images.lacachapera.es/arepas/arepa-catira.webp",
+	  "allergens": [
+		"lacteos",
+		"mostaza"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepas-4",
+	  "name": {
+		"es": "Arepa Perfecta",
+		"en": "Arepa Perfect One",
+		"ca": "Arepa Perfecta"
+	  },
+	  "price": 7.5,
+	  "description": {
+		"es": "Deliciosa arepa rellena de tajada y queso blanco rallado. ¡Simplemente perfecta!",
+		"en": "Delicious arepa filled with sweet plantain and shredded white cheese. Simply perfect!",
+		"ca": "Deliciosa arepa farcida de plàtan madur i formatge blanc ratllat. Simplement perfecta!"
+	  },
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepas"
+	  },
+	  "image": "https://images.lacachapera.es/arepas/arepa-perfecta.webp",
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepas-5",
+	  "name": {
+		"es": "Arepa Chévere",
+		"en": "Arepa Chévere",
+		"ca": "Arepa Chévere"
+	  },
+	  "price": 7.5,
+	  "description": {
+		"es": "Deliciosa arepa rellena de jamón y queso amarillo rallado. ¡Un clásico irresistible!",
+		"en": "Delicious arepa filled with ham and shredded yellow cheese. An irresistible classic!",
+		"ca": "Deliciosa arepa farcida de pernil i formatge groc ratllat. Un clàssic irresistible!"
+	  },
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepas"
+	  },
+	  "image": "https://images.lacachapera.es/arepas/arepa-chevere.webp",
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepas-6",
+	  "name": {
+		"es": "Arepa Rumbera",
+		"en": "Arepa Rumbera",
+		"ca": "Arepa Rumbera"
+	  },
+	  "price": 10,
+	  "description": {
+		"es": "Deliciosa arepa rellena de pernil y queso amarillo. ¡Perfecta para cualquier ocasión!",
+		"en": "Delicious arepa filled with roasted pork and yellow cheese. Perfect for any occasion!",
+		"ca": "Deliciosa arepa farcida de pernil i formatge groc. Perfecta per a qualsevol ocasió!"
+	  },
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepas"
+	  },
+	  "image": "https://images.lacachapera.es/arepas/arepa-rumbera.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepas-7",
+	  "name": {
+		"es": "Arepa Ying Yang",
+		"en": "Arepa Ying Yang",
+		"ca": "Arepa Ying Yang"
+	  },
+	  "price": 7.5,
+	  "description": {
+		"es": "Clásica arepa rellena de caraotas (alubias negras) y queso blanco rallado. ¡Simplemente deliciosa!",
+		"en": "Classic arepa filled with black beans and shredded white cheese. Simply delicious!",
+		"ca": "Clàssica arepa farcida de mongetes negres i formatge blanc ratllat. Simplement deliciosa!"
+	  },
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepas"
+	  },
+	  "image": "https://images.lacachapera.es/arepas/arepa-yingyang.webp",
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepas-8",
+	  "name": {
+		"es": "Arepa Apureña",
+		"en": "Arepa Apureña",
+		"ca": "Arepa Apureña"
+	  },
+	  "price": 12,
+	  "description": {
+		"es": "Deliciosa arepa rellena de picaña, queso asado y guasacaca.",
+		"en": "Delicious arepa filled with picanha, grilled cheese, and guasacaca.",
+		"ca": "Deliciosa arepa farcida de picaña, formatge a la planxa i guasacaca."
+	  },
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepas"
+	  },
+	  "image": "https://images.lacachapera.es/arepas/arepa-apurena.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": true
+	  }
+	},
+	{
+	  "id": "arepas-9",
+	  "name": {
+		"es": "Arepa Quesúa",
+		"en": "Arepa Quesúa",
+		"ca": "Arepa Quesúa"
+	  },
+	  "price": 8,
+	  "description": {
+		"es": "Una delicia rellena con queso de mano fresco, queso llanero rallado y un toque de queso Gouda rallado. Esta combinación ofrece una experiencia cremosa y sabrosa, ideal para los amantes del queso.",
+		"en": "A delight filled with fresh hand cheese, shredded llanero cheese, and a touch of shredded Gouda cheese. This combination offers a creamy and flavorful experience, perfect for cheese lovers.",
+		"ca": "Una delícia farcida amb formatge de mà fresc, formatge llanero ratllat i un toc de formatge Gouda ratllat. Aquesta combinació ofereix una experiència cremosa i saborosa, ideal per als amants del formatge."
+	  },
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepas"
+	  },
+	  "image": "https://images.lacachapera.es/arepas/arepa-quesua.webp",
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepas-10",
+	  "name": {
+		"es": "Arepa Americana",
+		"en": "Arepa Americana",
+		"ca": "Arepa Americana"
+	  },
+	  "price": 8.5,
+	  "description": {
+		"es": "Una arepa rellena con crujiente bacon, queso Gouda amarillo rallado y queso Cheddar. Una mezcla irresistible de sabores que combina lo mejor de los ingredientes americanos.",
+		"en": "An arepa filled with crispy bacon, shredded yellow Gouda cheese, and Cheddar cheese. An irresistible blend of flavors that combines the best of American ingredients.",
+		"ca": "Una arepa farcida amb bacó cruixent, formatge Gouda groc ratllat i formatge Cheddar. Una barreja irresistible de sabors que combina el millor dels ingredients americans."
+	  },
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepas"
+	  },
+	  "image": "https://images.lacachapera.es/arepas/arepa-americana.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepas-11",
+	  "name": {
+		"es": "Arepa Ranchera",
+		"en": "Arepa Ranchera",
+		"ca": "Arepa Ranchera"
+	  },
+	  "price": 10.5,
+	  "description": {
+		"es": "Una arepa rellena con Junquito, deliciosa Reina Pepiada y queso Gouda amarillo rallado. Una combinación robusta y sabrosa que ofrece una explosión de sabores típicos venezolanos.",
+		"en": "An arepa filled with Junquito, delicious Reina Pepiada, and shredded yellow Gouda cheese. A robust and flavorful combination that offers an explosion of typical Venezuelan flavors.",
+		"ca": "Una arepa farcida amb Junquito, deliciosa Reina Pepiada i formatge Gouda groc ratllat. Una combinació robusta i saborosa que ofereix una explosió de sabors típics veneçolans."
+	  },
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepas"
+	  },
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepas-12",
+	  "name": {
+		"es": "Arepa \"La Venezolana\"",
+		"en": "Arepa \"La Venezolana\"",
+		"ca": "Arepa \"La Venezolana\""
+	  },
+	  "price": 10.5,
+	  "description": {
+		"es": "Sabrosa arepa rellena de carne mechada, caraotas (alubias negras), queso blanco y tajadas de plátano maduro. ¡Una delicia tradicional!",
+		"en": "Tasty arepa filled with shredded beef, black beans, white cheese, and sweet plantain slices. A traditional delight!",
+		"ca": "Saborosa arepa farcida de carn desfilada, mongetes negres, formatge blanc i talls de plàtan madur. Una delícia tradicional!"
+	  },
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepas"
+	  },
+	  "image": "https://images.lacachapera.es/arepas/arepa-lavenezolana.webp",
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepas-13",
+	  "name": {
+		"es": "Arepa Salto Ángel",
+		"en": "Arepa Angel Falls",
+		"ca": "Arepa Salt de l'Àngel"
+	  },
+	  "price": 12,
+	  "description": {
+		"es": "Una arepa excepcional rellena de carne mechada, junquito (cerdo frito), reina pepiada, queso de mano y aguacate fresco. ¡Una combinación divina de sabores venezolanos!",
+		"en": "An exceptional arepa filled with shredded beef, fried pork, reina pepiada, hand cheese, and fresh avocado. A divine combination of Venezuelan flavors!",
+		"ca": "Una arepa excepcional farcida de carn desfilada, llardons, reina pepiada, formatge de mà i alvocat fresc. Una combinació divina de sabors veneçolans!"
+	  },
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepas"
+	  },
+	  "image": "https://images.lacachapera.es/arepas/arepa-salto-angel.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepas-14",
+	  "name": {
+		"es": "Arepa \"La Libertadora\"",
+		"en": "Arepa \"La Libertadora\"",
+		"ca": "Arepa \"La Libertadora\""
+	  },
+	  "price": 12,
+	  "description": {
+		"es": "Deliciosa arepa rellena de pollo mechado, queso asado, bacon crujiente, aguacate fresco y tajadas dulces de plátano maduro. ¡Una explosión de sabores!",
+		"en": "Delicious arepa filled with shredded chicken, grilled cheese, crispy bacon, fresh avocado, and sweet plantain slices. An explosion of flavors!",
+		"ca": "Deliciosa arepa farcida de pollastre desfilat, formatge a la planxa, bacó cruixent, alvocat fresc i talls dolços de plàtan madur. Una explosió de sabors!"
+	  },
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepas"
+	  },
+	  "image": "https://images.lacachapera.es/arepas/arepa-altamira.webp",
+	  "allergens": [
+		"lacteos",
+		"mostaza"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+		"id": "arepas-15",
+		"name": {
+		  "es": "Arepa Fusión: Atardecer en Juan Griego",
+		  "en": "Arepa Fusión: Atardecer en Juan Griego",
+		  "ca": "Arepa Fusión: Atardecer en Juan Griego"
+		},
+		"price": 15,
+		"description": {
+		  "es": "En La Cachapera, presentamos Atardecer en Juan Griego ganadora de la Ruta de la Arepa Madrid 2024, una arepa que homenajea la bahía de Juan Griego en la Isla de Margarita, donde el atardecer se tiñe de rojos, naranjas y dorados, recordando la lucha por la libertad en el Fortín de la Galera. Creada por los Hermanos Moya, interpretada por el chef Luis Ojeda, cada bocado evoca los colores y sabores de esta tierra, fusionando historia, naturaleza y esperanza."
+		},
+		"category": {
+		  "es": "arepas",
+		  "en": "arepas",
+		  "ca": "arepas"
+		},
+		"image": "https://images.lacachapera.es/arepas/arepa-fusion.webp",
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": false,
+		  "poblenou": false,
+		  "sueca": false,
+		  "ferias": false
+		}
+	  },
+	{
+		"id": "arepas-16",
+		"name": {
+		  "es": "Arepa Fantasía Paraüaipoa",
+		  "en": "Arepa Fantasía Paraüaipoa",
+		  "ca": "Arepa Fantasía Paraüaipoa"
+		},
+		"price": 9,
+		"description": {
+		  "es": "Arepa de maíz blanco y morado amasada con chips micronizados de plátano macho / tostones y un toque especial de la casa, rellena de guiso de cabrito al coco, tajadas de plátano macho maduro, aguacate y queso fresco hilado. Ganadora de la Ruta de la Arepa Madrid 2025"
+		},
+		"category": {
+		  "es": "arepas",
+		  "en": "arepas",
+		  "ca": "arepas"
+		},
+		"image": "https://images.lacachapera.es/arepas/Arepa-Fantasía-Paraguaipoa.webp",
+		"availability": {
+		  "general": true,
+		  "villarroel":false,
+		  "sagrada": false,
+		  "chueca": true,
+		  "poblenou": false,
+		  "sueca": false,
+		  "ferias": false
+		}
+	  },
+	{
+	  "id": "arepa-hija-unica-0",
+	  "name": {
+		"es": "Arepa Viuda",
+		"en": "Arepa Viuda",
+		"ca": "Arepa Viuda"
+	  },
+	  "price": 4,
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepass"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepa-hija-unica-1",
+	  "name": {
+		"es": "Arepa de Carne Mechada",
+		"en": "Arepa Shredded beef",
+		"ca": "Arepa Carn esfilagarsada"
+	  },
+	  "price": 8,
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepass"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepa-hija-unica-2",
+	  "name": {
+		"es": "Arepa de Pollo Mechado",
+		"en": "Arepa Shredded Chicken",
+		"ca": "Arepa Pollastre Esfilagarsat"
+	  },
+	  "price": 8,
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepass"
+	  },
+	  "allergens": [
+		"lacteos",
+		"mostaza"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepa-hija-unica-3",
+	  "name": {
+		"es": "Arepa de Reina Pepiada",
+		"en": "Arepa Reina Pepiada",
+		"ca": "Arepa Reina Pepiada"
+	  },
+	  "price": 8,
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepass"
+	  },
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"lacteos",
+		"mostaza",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepa-hija-unica-4",
+	  "name": {
+		"es": "Arepa de Caraotas",
+		"en": "Arepa Black beans",
+		"ca": "Arepa Mongetes negres"
+	  },
+	  "price": 7,
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepass"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepa-hija-unica-5",
+	  "name": {
+		"es": "Arepa de Pernil",
+		"en": "Arepa Pork leg",
+		"ca": "Arepa Pernil de porc"
+	  },
+	  "price": 8.5,
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepass"
+	  },
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepa-hija-unica-6",
+	  "name": {
+		"es": "Arepa de Queso Blanco",
+		"en": "Arepa White Cheese",
+		"ca": "Arepa Formatge Blanc"
+	  },
+	  "price": 7,
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepass"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepa-hija-unica-7",
+	  "name": {
+		"es": "Arepa de Queso de Mano",
+		"en": "Arepa Queso de Mano",
+		"ca": "Arepa Queso de Mano"
+	  },
+	  "price": 7,
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepass"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "arepa-hija-unica-8",
+	  "name": {
+		"es": "Arepa de Cochino Frito",
+		"en": "Arepa Fried Pork",
+		"ca": "Arepa Porc Fregit"
+	  },
+	  "price": 8.5,
+	  "category": {
+		"es": "arepas",
+		"en": "arepas",
+		"ca": "arepass"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "plato-1",
+	  "name": {
+		"es": "Pabellon",
+		"en": "Pabellon",
+		"ca": "Pabellon"
+	  },
+	  "price": 15.5,
+	  "description": {
+		"es": "El plato nacional de Venezuela, el pabellón criollo, combina carne mechada (ternera deshilachada estofada), arroz blanco, caraotas negras (alubias negras) y tajadas (rebanadas de plátano macho maduro frita)), enriquecido con huevo, queso rallado y aguacate, creando una experiencia culinaria diversa y rica en sabores y texturas.",
+		"en": "The national dish of Venezuela, the pabellón criollo, combines shredded beef, white rice, black beans (caraotas negras), and tajadas (fried ripe plantain slices), enriched with egg, grated cheese, and avocado, creating a diverse culinary experience rich in flavors and textures.",
+		"ca": "El plat nacional de Veneçuela, el pabellón criollo, combina carn entatxonada (ternera estofada desglaçada), arròs blanc, caraotas negres (fesols negres) i tajadas (llàmines de plàtan macho madur fregides), enriquit amb ou, formatge ratllat i alvocat, creant una experiència culinària diversa i rica en sabors i textures."
+	  },
+	  "category": {
+		"es": "Especialidades Venezolanas",
+		"en": "Venezuelan Specialties",
+		"ca": "Especialitats Veneçolanes"
+	  },
+	  "image": "https://images.lacachapera.es/platos/pabellon.webp",
+	  "allergens": [
+		"lacteos",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "plato-2",
+	  "name": {
+		"es": "Cachapa Burguer",
+		"en": "Burguer Cachapa",
+		"ca": "Hamburguesa Cachapa"
+	  },
+	  "price": 13.5,
+	  "description": {
+		"es": "Base de cachapa (tortilla de maíz) , queso de mano tradicional, carne 100% de ternera, queso chedar, pulled pork ahumado, salsa de queso checar trufado, bacon.",
+		"en": "Cachapa (corn tortilla) base, traditional hand cheese, 100% beef, cheddar cheese, smoked pulled pork, truffled cheese sauce, bacon",
+		"ca": "Base de cachapa (truita de blat de moro) , formatge de mà tradicional, carn 100% de vedella, formatge chedar, pulled pork fumat, salsa de formatge checar trufado, bacon"
+	  },
+	  "category": {
+		"es": "Especialidades Venezolanas",
+		"en": "Venezuelan Specialties",
+		"ca": "Especialitats Veneçolanes"
+	  },
+	  "image": "https://images.lacachapera.es/platos/cachapaBurguer.webp",
+	  "allergens": [
+		"lacteos",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "postres-1",
+	  "name": {
+		"es": "Tarta Tres Leches",
+		"en": "Three Milks Cake",
+		"ca": "Tarta Tres Leches"
+	  },
+	  "price": 6.5,
+	  "description": {
+		"es": "Bizcocho bañado en tres tipos de leche (leche evaporada, crema de leche y leche condensada).",
+		"en": "Cake soaked in three types of milk (evaporated milk, cream, and condensed milk).",
+		"ca": "Pa de pessic banyat en tres tipus de llet (llet evaporada, crema de llet i llet condensada)."
+	  },
+	  "category": {
+		"es": "postres",
+		"en": "desserts",
+		"ca": "postres"
+	  },
+	  "image": "https://images.lacachapera.es/postres/tarta-tres-leches.webp",
+	  "allergens": [
+		"gluten",
+		"lacteos",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "postres-2",
+	  "name": {
+		"es": "Quesillo",
+		"en": "Quesillo - Venezuelan Flan",
+		"ca": "Quesillo"
+	  },
+	  "price": 5.5,
+	  "description": {
+		"es": "Flan cremoso de vainilla y huevo al estilo venezolano.",
+		"en": "Creamy vanilla and egg flan, Venezuelan style.",
+		"ca": "Flam cremós de vainilla i ou a l'estil veneçolà"
+	  },
+	  "category": {
+		"es": "postres",
+		"en": "desserts",
+		"ca": "postres"
+	  },
+	  "image": "https://images.lacachapera.es/postres/quesillo.webp",
+	  "allergens": [
+		"lacteos",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "postres-3",
+	  "name": {
+		"es": "Tequeños de Nutella",
+		"en": "Nutella Tequeños",
+		"ca": "Tequeños de Nutella"
+	  },
+	  "price": 7.5,
+	  "description": {
+		"es": "Deditos de hojaldre rellenos de nutella.",
+		"en": "Puff pastry fingers filled with Nutella.",
+		"ca": "Dits de pasta de full farcits de nutella."
+	  },
+	  "category": {
+		"es": "postres",
+		"en": "desserts",
+		"ca": "postres"
+	  },
+	  "image": "https://images.lacachapera.es/postres/tequenos-de-nutella.webp",
+	  "allergens": [
+		"gluten",
+		"frutos-de-cascara",
+		"lacteos",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "postres-4",
+	  "name": {
+		"es": "Marquesa de Sabores Exclusivos",
+		"en": "Marquesa of Exclusive Flavors",
+		"ca": "Marquesa de Sabors Exclusius"
+	  },
+	  "price": 7,
+	  "description": {
+		"es": "Pirulin o samba de fresa.",
+		"en": "Pirulin, or strawberry Samba.",
+		"ca": "Pirulin o samba de fresa."
+	  },
+	  "category": {
+		"es": "postres",
+		"en": "desserts",
+		"ca": "postres"
+	  },
+	  "image": "https://images.lacachapera.es/postres/marquesa-de-cocosette.webp",
+	  "allergens": [
+		"gluten",
+		"frutos-de-cascara",
+		"soja",
+		"lacteos",
+		"mostaza"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+		"id": "postres-5",
+		"name": {
+		  "es": "Golfeado",
+		  "en": "Golfeado",
+		  "ca": "Golfeado"
+		},
+		"price": 5,
+		"description": {
+		  "es": "Un icónico pan dulce de la gastronomía venezolana, impregnado con la dulzura del papelón (caña de azúcar morena sin refinar) y toques aromáticos de anís. Este enrollado, con su masa tierna y su esencia caramelizada, se complementa a la perfección cuando se le añade un trozo de queso blanco fresco, creando un contraste entre lo dulce y lo salado que conquista el paladar.",
+		  "en": "An iconic Venezuelan sweet bread, infused with the sweetness of papelón (unrefined brown sugar cane) and aromatic touches of anise. This roll, with its tender dough and caramelized essence, is perfectly complemented when a piece of fresh white cheese is added, creating a contrast between sweet and salty that conquers the palate.",
+		  "ca": "Un icònic pa dolç de la gastronomia veneçolana, impregnat amb la dolçor del papelón (canya de sucre morena sense refinar) i tocs aromàtics d'anís. Aquest enrotllat, amb la seva massa tendra i la seva essència caramel·litzada, es complementa a la perfecció quan s'hi afegeix un tros de formatge blanc fresc, creant un contrast entre el dolç i el salat que conquista el paladar."
+		},
+		"category": {
+		"es": "postres",
+		"en": "desserts",
+		"ca": "postres"
+	  	},
+		"image": "https://images.lacachapera.es/desayunos/golfeado.webp",
+		"allergens": [
+		  "gluten",
+		  "lacteos",
+		  "huevos"
+		],
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": false,
+		  "poblenou": false,
+		  "sueca": false,
+		  "ferias": false
+		}
+	  },
+	{
+	  "id": "bebidas-1",
+	  "name": {
+		"es": "Batidos de Frutas",
+		"en": "Fruit Shakes",
+		"ca": "Batuts de Fruites"
+	  },
+	  "price": 6.4,
+	  "description": {
+		"es": "Batidos de frutas naturales con agua o leche +0,80€. De mango, maracuyá, guanábana, tamarindo, fresa, guayaba, piña, papaya o mora.",
+		"en": "Natural fruit shakes with water or milk +0,80€. Choices include mango, passion fruit, soursop, tamarind, strawberry, guava, pineapple, papaya, or blackberry.",
+		"ca": "Batuts de fruites naturals amb aigua o llet +0,80€. De mango, maracujà, guanàbana, tamarinde, maduixa, guaiaba, pinya, papaia o mora."
+	  },
+	  "category": {
+		"es": "bebidas",
+		"en": "drinks",
+		"ca": "begudes"
+	  },
+	  "image": "https://images.lacachapera.es/bebidas/batido.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "bebidas-2",
+	  "name": {
+		"es": "Papelón con Limón",
+		"en": "Papelon - Brown Sugar and Lime Drink",
+		"ca": "Panela amb llimona"
+	  },
+	  "price": 4.5,
+	  "description": {
+		"es": "Bebida tradicional venezolana hecha de papelón (caña de azúcar morena sin refinar) disuelto en agua y mezclado con jugo de limón. Es refrescante y conocida por su sabor dulce y ligeramente ácido.",
+		"en": "Traditional Venezuelan drink made from papelón (unrefined brown sugar cane) dissolved in water and mixed with lemon juice. It is refreshing and known for its sweet and slightly sour taste.",
+		"ca": "Beguda tradicional veneçolana feta de papelón (canya de sucre morena sense refinar) dissolta en aigua i barrejada amb suc de llimona. És refrescant i coneguda pel seu gust dolç i lleugerament àcid."
+	  },
+	  "category": {
+		"es": "bebidas",
+		"en": "drinks",
+		"ca": "begudes"
+	  },
+	  "image": "https://images.lacachapera.es/bebidas/papelon-con-limon.webp",
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "bebidas-3",
+	  "name": {
+		"es": "Chicha",
+		"en": "Chicha",
+		"ca": "Chicha"
+	  },
+	  "price": 4.5,
+	  "description": {
+		"es": "Deliciosa y cremosa chicha tradicional venezolana.",
+		"en": "Delicious and creamy traditional Venezuelan chicha.",
+		"ca": "Deliciosa i cremosa chicha tradicional veneçolana."
+	  },
+	  "category": {
+		"es": "bebidas",
+		"en": "drinks",
+		"ca": "begudes"
+	  },
+	  "image": "https://images.lacachapera.es/bebidas/chicha.webp",
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "bebidas-4",
+	  "name": {
+		"es": "Refrescos",
+		"en": "Soft Drinks",
+		"ca": "Refrescants"
+	  },
+	  "price": 3,
+	  "description": {
+		"es": "Coca Cola, Coca Cola Zero, Fanta Limón, Fanta Naranja, Sprite, Aquarius, Nestea Limón",
+		"en": "Coca Cola, Coca Cola Zero, Fanta Lemon, Fanta Orange, Sprite, Aquarius, Nestea Lemon.",
+		"ca": "Coca Cola, Coca Cola Zero, Fanta Limón, Fanta Naranja, Sprite, Aquarius, Nestea Limón"
+	  },
+	  "category": {
+		"es": "bebidas",
+		"en": "drinks",
+		"ca": "begudes"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "bebidas-5",
+	  "name": {
+		"es": "Malta Polar",
+		"en": "Polar Malta",
+		"ca": "Malta Polar"
+	  },
+	  "price": 3,
+	  "description": {
+		"es": "Una bebida refrescante no alcohólica de origen venezolano, con un sabor único a malta que recuerda a los cereales tostados.",
+		"en": "A non-alcoholic refreshing beverage from Venezuela, with a unique malt flavor reminiscent of toasted cereals.",
+		"ca": "Una beguda refrescant no alcohòlica d'origen veneçolà, amb un sabor únic de malta que recorda als cereals torrats."
+	  },
+	  "category": {
+		"es": "bebidas",
+		"en": "drinks",
+		"ca": "begudes"
+	  },
+	  "image": "https://images.lacachapera.es/bebidas/malta.webp",
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "bebidas-5.1",
+	  "name": {
+		"es": "Malta artesanal +58CCS",
+		"en": "Malta artesanal +58CCS",
+		"ca": "Malta artesanal +58CCS"
+	  },
+	  "price": 3.5,
+	  "description": {
+		"es": "Una bebida refrescante no alcohólica de origen venezolano, con un sabor único a malta que recuerda a los cereales tostados.",
+		"en": "A non-alcoholic refreshing beverage from Venezuela, with a unique malt flavor reminiscent of toasted cereals.",
+		"ca": "Una beguda refrescant no alcohòlica d'origen veneçolà, amb un sabor únic de malta que recorda als cereals torrats."
+	  },
+	  "category": {
+		"es": "bebidas",
+		"en": "drinks",
+		"ca": "begudes"
+	  },
+	  "image": "https://images.lacachapera.es/bebidas/malta58CSS.webp",
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "bebidas-6",
+	  "name": {
+		"es": "Frescolita",
+		"en": "Frescolita",
+		"ca": "Frescolita"
+	  },
+	  "price": 3.5,
+	  "description": {
+		"es": "La soda venezolana de sabor a vainilla y caramelo que ha enamorado paladares por generaciones.",
+		"en": "The Venezuelan soda with a vanilla and caramel flavor that has won over palates for generations.",
+		"ca": "La refrescant veneçolana de gust a vainilla i caramel que ha enamorat paladars per generacions."
+	  },
+	  "category": {
+		"es": "bebidas",
+		"en": "drinks",
+		"ca": "begudes"
+	  },
+	  "image": "https://images.lacachapera.es/bebidas/frescolita.webp",
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "bebidas-7",
+	  "name": {
+		"es": "Agua",
+		"en": "Water",
+		"ca": "Aigua"
+	  },
+	  "price": 2,
+	  "description": {
+		"es": "Refréscate con agua pura y cristalina.",
+		"en": "Refresh yourself with pure and crystalline water.",
+		"ca": "Refresca't amb aigua neta i fresca"
+	  },
+	  "category": {
+		"es": "bebidas",
+		"en": "drinks",
+		"ca": "begudes"
+	  },
+	  "image": "https://images.lacachapera.es/bebidas/agua.webp",
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "bebidas-8",
+	  "name": {
+		"es": "Agua con gas",
+		"en": "Sparkling water",
+		"ca": "Aigua amb gas"
+	  },
+	  "price": 2.5,
+	  "description": {
+		"es": "Refrescate con agua pura y burbujeante.",
+		"en": "Refresh yourself with pure and sparkling water.",
+		"ca": "Refresca't amb aigua pura i amb gas."
+	  },
+	  "category": {
+		"es": "bebidas",
+		"en": "drinks",
+		"ca": "begudes"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cafes-1",
+	  "name": {
+		"es": "Café Solo",
+		"en": "Black Coffee",
+		"ca": "Café Sol"
+	  },
+	  "price": 1.35,
+	  "description": {
+		"es": "Un shot de energía en forma de café, fuerte y sin adulterar.",
+		"en": "A shot of energy in the form of coffee, strong and unadulterated.",
+		"ca": "Un raig d'energia en forma de cafè, fort i sense adulterar."
+	  },
+	  "category": {
+		"es": "cafés",
+		"en": "coffes",
+		"ca": "cafès"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cafes-2",
+	  "name": {
+		"es": "Café Americano",
+		"en": "Americano Coffee",
+		"ca": "Cafè Americà"
+	  },
+	  "price": 1.95,
+	  "description": {
+		"es": "Un café suave y aromático, ideal para cualquier momento del día.",
+		"en": "A smooth and aromatic coffee, perfect for any time of the day.",
+		"ca": "Un cafè suau i aromàtic, ideal per a qualsevol moment del dia."
+	  },
+	  "category": {
+		"es": "cafés",
+		"en": "coffes",
+		"ca": "cafès"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cafes-3",
+	  "name": {
+		"es": "Café Cortado",
+		"en": "Coffee with a Dash of Milk",
+		"ca": "Café tallat"
+	  },
+	  "price": 1.65,
+	  "description": {
+		"es": "Café con una pequeña dosis de leche, ideal para quienes buscan equilibrio entre suavidad y carácter.",
+		"en": "Coffee with a small dose of milk, ideal for those seeking a balance between smoothness and character.",
+		"ca": "Cafè amb una petita dosi de llet, ideal per a quines busquen equilibri entre suavitat i caràcter."
+	  },
+	  "category": {
+		"es": "cafés",
+		"en": "coffes",
+		"ca": "cafès"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cafes-4",
+	  "name": {
+		"es": "Café con Leche",
+		"en": "Coffee with Milk",
+		"ca": "Café amb Llet"
+	  },
+	  "price": 1.95,
+	  "description": {
+		"es": "Una combinación armoniosa de café y leche, perfecto para comenzar el día.",
+		"en": "A harmonious combination of coffee and milk, perfect to start the day.",
+		"ca": "Una combinació harmònica de cafè i llet, perfecte per començar el dia."
+	  },
+	  "category": {
+		"es": "cafés",
+		"en": "coffes",
+		"ca": "cafès"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cafes-5",
+	  "name": {
+		"es": "Café Bombón",
+		"en": "Sweetened Coffee with Condensed Milk",
+		"ca": "Café Bombó"
+	  },
+	  "price": 2,
+	  "description": {
+		"es": "Una delicia de café acompañado con leche condensada, creando una dulce sinfonía en tu boca.",
+		"en": "A delightful coffee accompanied by condensed milk, creating a sweet symphony in your mouth.",
+		"ca": "Una delícia de cafè acompanyat amb llet condensada, creant una dolça simfonia a la teva boca."
+	  },
+	  "category": {
+		"es": "cafés",
+		"en": "coffes",
+		"ca": "cafès"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cafes-6",
+	  "name": {
+		"es": "Café Carajillo",
+		"en": "Coffee with Liquor",
+		"ca": "Café Carajillo"
+	  },
+	  "price": 2.5,
+	  "description": {
+		"es": "La unión perfecta entre el café y el licor, usualmente brandy o ron, para aquellos días que requieren un extra.",
+		"en": "The perfect union between coffee and liquor, usually brandy or rum, for those days that require an extra kick.",
+		"ca": "La unió perfecta entre el cafè i el licor, normalment brandy o ron, per a aquells dies que requereixen un extra."
+	  },
+	  "category": {
+		"es": "cafés",
+		"en": "coffes",
+		"ca": "cafès"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cafes-7",
+	  "name": {
+		"es": "Infusiones",
+		"en": "Infusions or Herbal Teas",
+		"ca": "Infusios"
+	  },
+	  "price": 1.95,
+	  "description": {
+		"es": "Relájate con nuestra variedad de infusiones, desde té verde hasta manzanilla.",
+		"en": "Relax with our variety of infusions, from green tea to chamomile.",
+		"ca": "Relaxa't amb la nostra àmplia varietat d'infusios, des del te verd fins a la camamilla"
+	  },
+	  "category": {
+		"es": "cafés",
+		"en": "coffes",
+		"ca": "cafès"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cafes-8",
+	  "name": {
+		"es": "Toddy caliente",
+		"en": "Hot Chocolate Toddy",
+		"ca": "Xocolata calenta Toddy"
+	  },
+	  "price": 3.6,
+	  "description": {
+		"es": "Bebida de chocolate caliente hecha con el polvo de chocolate de la marca Toddy, mezclado con leche o agua caliente. Ideal para calentar en días fríos, ofrece un sabor rico y reconfortante",
+		"en": "Hot chocolate drink made with Toddy brand chocolate powder, mixed with hot milk or water. Ideal for warming up on cold days, it offers a rich and comforting flavor",
+		"ca": "Beguda de xocolata calenta feta amb el pols de xocolata de la marca Toddy, barrejada amb llet o aigua calenta. Ideal per escalfar-se en dies freds, ofereix un sabor ric i reconfortant"
+	  },
+	  "category": {
+		"es": "cafés",
+		"en": "cafés",
+		"ca": "cafés"
+	  },
+	  "allergens": [
+		"gluten",
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cervezas-1",
+	  "name": {
+		"es": "Caña Budweiser",
+		"en": "Budweiser Draft",
+		"ca": "Canya Budweiser"
+	  },
+	  "price": 3,
+	  "description": {
+		"es": "Disfruta de una caña fresca de esta famosa cerveza americana de sabor suave y refrescante.",
+		"en": "Enjoy a fresh draft of this famous American beer with a smooth and refreshing taste.",
+		"ca": "Gaudeix d'una canya fresca d'aquesta famosa cervesa americana de sabor suau i refrescant."
+	  },
+	  "category": {
+		"es": "cervezas",
+		"en": "beers",
+		"ca": "cerveses"
+	  },
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cervezas-2",
+	  "name": {
+		"es": "Media Budweiser",
+		"en": "Large Budweiser",
+		"ca": "Mitja Budweiser"
+	  },
+	  "price": 4,
+	  "description": {
+		"es": "Si prefieres una cantidad generosa, opta por nuestra Budweiser en media, con medio litro de esta refrescante cerveza.",
+		"en": "If you prefer a generous amount, opt for our Budweiser in a half-liter, with half a liter of this refreshing beer.",
+		"ca": "Si prefereixes una quantitat generosa, opta per la nostra Budweiser en mitjana, amb mig litre d'aquesta cervesa refrescant."
+	  },
+	  "category": {
+		"es": "cervezas",
+		"en": "beers",
+		"ca": "cerveses"
+	  },
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cervezas-3",
+	  "name": {
+		"es": "Clara",
+		"en": "Light Beer",
+		"ca": "Clara"
+	  },
+	  "price": 3,
+	  "description": {
+		"es": "Una cerveza ligera y refrescante, perfecta para combatir el calor.",
+		"en": "A light and refreshing beer, perfect to beat the heat.",
+		"ca": "Una cervesa lleugera i refrescant, perfecta per combatre la calor."
+	  },
+	  "category": {
+		"es": "cervezas",
+		"en": "beers",
+		"ca": "cerveses"
+	  },
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": false,
+		"poblenou": true,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+		"id": "cervezas-3.1",
+		"name": {
+		  "es": "Doble Clara",
+		  "en": "Light Beer",
+		  "ca": "Doble Clara"
+		},
+		"price": 3,
+		"description": {
+		  "es": "Una cerveza ligera y refrescante, perfecta para combatir el calor.",
+		  "en": "A light and refreshing beer, perfect to beat the heat.",
+		  "ca": "Una cervesa lleugera i refrescant, perfecta per combatre la calor."
+		},
+		"category": {
+		  "es": "cervezas",
+		  "en": "beers",
+		  "ca": "cerveses"
+		},
+		"allergens": [
+		  "gluten"
+		],
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": true,
+		  "poblenou": false,
+		  "sueca": false,
+		  "ferias": false
+		}
+	  },
+	{
+	  "id": "cervezas-4",
+	  "name": {
+		"es": "Media Clara",
+		"en": "Large Light Beer",
+		"ca": "Mitja Clara"
+	  },
+	  "price": 4,
+	  "description": {
+		"es": "La misma cerveza Clara, pero en una presentación más grande para un disfrute prolongado, con medio litro de esta cerveza refrescante.",
+		"en": "The same Clara beer, but in a larger presentation for prolonged enjoyment, with half a liter of this refreshing beer.",
+		"ca": "La mateixa cervesa Clara, però en una presentació més gran per a un gaudi prolongat, amb mig litre d'aquesta cervesa refrescant."
+	  },
+	  "category": {
+		"es": "cervezas",
+		"en": "beers",
+		"ca": "cerveses"
+	  },
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cervezas-5",
+	  "name": {
+		"es": "Corona",
+		"en": "Corona",
+		"ca": "Corona"
+	  },
+	  "price": 4,
+	  "description": {
+		"es": "La icónica cerveza mexicana, ideal para acompañar con una rodaja de limón.",
+		"en": "The iconic Mexican beer, ideal to accompany with a slice of lemon.",
+		"ca": "La cervesa mexicana icònica, ideal per acompanyar amb una rodanxa de llimona."
+	  },
+	  "category": {
+		"es": "cervezas",
+		"en": "beers",
+		"ca": "cerveses"
+	  },
+	  "image": "https://images.lacachapera.es/cervezas/corona.webp",
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cervezas-6",
+	  "name": {
+		"es": "Polarcita",
+		"en": "Polarcita",
+		"ca": "Polarcita"
+	  },
+	  "price": 4,
+	  "description": {
+		"es": "Una cerveza venezolana ligera y refrescante, perfecta para cualquier ocasión.",
+		"en": "A light and refreshing Venezuelan beer, perfect for any occasion.",
+		"ca": "Una cervesa veneçolana lleugera i refrescant, perfecta per a qualsevol ocasió."
+	  },
+	  "category": {
+		"es": "cervezas",
+		"en": "beers",
+		"ca": "cerveses"
+	  },
+	  "image": "https://images.lacachapera.es/cervezas/polar.webp",
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cervezas-6.1",
+	  "name": {
+		"es": "Polar Pilsen",
+		"en": "Polar Pilsen",
+		"ca": "Polar Pilsen"
+	  },
+	  "price": 3.5,
+	  "description": {
+		"es": "Con cuerpo redondo, constante y agradable.Exhibe un balance perfectamente equilibrado entre el amargor y el cuerpo. La calidad del amargo es fina y de intensidad pasajera.",
+		"en": "With a round, consistent and pleasant body. It exhibits a perfectly balanced harmony between bitterness and body. The bitterness is fine in quality and of fleeting intensity.",
+		"ca": "Amb un cos rodó, constant i agradable. xhibeix un equilibri perfectament harmonitzat entre l’amargor i el cos. La qualitat de l’amargor és fina i d’intensitat passatgera."
+	  },
+	  "category": {
+		"es": "cervezas",
+		"en": "beers",
+		"ca": "cerveses"
+	  },
+	  "image": "https://images.lacachapera.es/cervezas/Cerveza_Polar_Pilsen.webp",
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cervezas-7",
+	  "name": {
+		"es": "San Miguel - Sin Gluten",
+		"en": "San Miguel - Gluten Free",
+		"ca": "San Miguel - Sense gluten"
+	  },
+	  "price": 4,
+	  "description": {
+		"es": "Una opción saludable para quienes buscan evitar el gluten sin sacrificar el sabor.",
+		"en": "A healthy option for those looking to avoid gluten without sacrificing taste.",
+		"ca": "Una opció saludable per a aquells que busquen evitar el gluten sense sacrificar el sabor."
+	  },
+	  "category": {
+		"es": "cervezas",
+		"en": "beers",
+		"ca": "cerveses"
+	  },
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cervezas-8",
+	  "name": {
+		"es": "Leffe - Doble Malta",
+		"en": "Leffe - Double Malt",
+		"ca": "Leffe - Doble malta"
+	  },
+	  "price": 4.3,
+	  "description": {
+		"es": "Disfruta del sabor profundo y complejo de esta cerveza belga con doble malta.",
+		"en": "Enjoy the deep and complex flavor of this Belgian double malt beer.",
+		"ca": "Gaudeix del sabor profund i complex d'aquesta cervesa belga amb doble malta."
+	  },
+	  "category": {
+		"es": "cervezas",
+		"en": "beers",
+		"ca": "cerveses"
+	  },
+	  "image": "https://images.lacachapera.es/cervezas/leffe.webp",
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cervezas-9",
+	  "name": {
+		"es": "San Miguel sin Alcohol",
+		"en": "San Miguel Non-Alcoholic",
+		"ca": "San Miguel sense alcohol"
+	  },
+	  "price": 3.5,
+	  "description": {
+		"es": "Todo el sabor de una buena cerveza, pero sin el alcohol. Ideal para quienes desean moderación.",
+		"en": "All the flavor of a good beer, but without the alcohol. Ideal for those seeking moderation.",
+		"ca": "Tot el sabor d'una bona cervesa, però sense alcohol. Ideal per a aquells que desitgen moderació."
+	  },
+	  "category": {
+		"es": "cervezas",
+		"en": "beers",
+		"ca": "cerveses"
+	  },
+	  "image": "https://images.lacachapera.es/cervezas/san-miguel.webp",
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},{
+		"id": "cervezas-9.1",
+		"name": {
+		  "es": "Mahou sin Alcohol",
+		  "en": "Mahou Non-Alcoholic",
+		  "ca": "Mahou sense alcohol"
+		},
+		"price": 3.5,
+		"description": {
+		  "es": "Todo el sabor de una buena cerveza, pero sin el alcohol. Ideal para quienes desean moderación.",
+		  "en": "All the flavor of a good beer, but without the alcohol. Ideal for those seeking moderation.",
+		  "ca": "Tot el sabor d'una bona cervesa, però sense alcohol. Ideal per a aquells que desitgen moderació."
+		},
+		"category": {
+		  "es": "cervezas",
+		  "en": "beers",
+		  "ca": "cerveses"
+		},
+		"image": "",
+		"allergens": [
+		  "gluten"
+		],
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": true,
+		  "poblenou": false,
+		  "sueca": false,
+		  "ferias": false
+		}
+	  },
+	{
+	  "id": "cervezas-10",
+	  "name": {
+		"es": "Cerveza Caraqueña",
+		"en": "Caraqueña Beer",
+		"ca": "Cervesa Caraqueña"
+	  },
+	  "price": 3.2,
+	  "description": {
+		"es": "Suave y refrescante, destacándose por su equilibrio perfecto entre sabores. Su color dorado claro y espuma cremosa ofrecen una experiencia sensorial única",
+		"en": "Smooth and refreshing, standing out for its perfect balance between flavors. Its clear golden color and creamy foam offer a unique sensory experience.",
+		"ca": "Suau i refrescant, destacant-se pel seu equilibri perfecte entre sabors. El seu color daurat clar i escuma cremosa ofereixen una experiència sensorial única."
+	  },
+	  "category": {
+		"es": "cervezas",
+		"en": "beers",
+		"ca": "cerveses"
+	  },
+	  "image": "https://images.lacachapera.es/cervezas/caraqueña.webp",
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cervezas-11",
+	  "name": {
+		"es": "Mochima",
+		"en": "Mochima",
+		"ca": "Mochima"
+	  },
+	  "price": 4.5,
+	  "description": {
+		"es": "Una cerveza con carácter y sabor distintivo, para aquellos que buscan algo diferente.",
+		"en": "A beer with a distinctive character and flavor, for those looking for something different.",
+		"ca": "Una cervesa amb caràcter i sabor distintiu, per a aquells que busquen alguna cosa diferent."
+	  },
+	  "category": {
+		"es": "cervezas",
+		"en": "beers",
+		"ca": "cerveses"
+	  },
+	  "image": "https://images.lacachapera.es/cervezas/mochima.webp",
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cervezas-12",
+	  "name": {
+		"es": "Stella Artois",
+		"en": "Stella Artois",
+		"ca": "Stella Artois"
+	  },
+	  "price": 4,
+	  "description": {
+		"es": "Una cerveza de origen belga, conocida mundialmente por su sabor refinado y elegante.",
+		"en": "A beer of Belgian origin, known worldwide for its refined and elegant taste.",
+		"ca": "Una cervesa d'origen belga, coneguda mundialment pel seu sabor refinat i elegant."
+	  },
+	  "category": {
+		"es": "cervezas",
+		"en": "beers",
+		"ca": "cerveses"
+	  },
+	  "image": "https://images.lacachapera.es/cervezas/stella.webp",
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cervezas-13",
+	  "name": {
+		"es": "Caña Stella Artois",
+		"en": "Stella Artois Draft",
+		"ca": "Canya Stella Artois"
+	  },
+	  "price": 3,
+	  "description": {
+		"es": "Disfruta de una caña fresca de esta reconocida cerveza belga, Stella Artois, con un sabor suave y equilibrado que deleita el paladar.",
+		"en": "Enjoy a fresh pint of this renowned Belgian beer, Stella Artois, with a smooth and balanced flavor that delights the palate.",
+		"ca": "Gaudeix d'una canya fresca d'aquesta reconeguda cervesa belga, Stella Artois, amb un sabor suau i equilibrat que delecta el paladar."
+	  },
+	  "category": {
+		"es": "cervezas",
+		"en": "beers",
+		"ca": "cerveses"
+	  },
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": false,
+		"poblenou": true,
+		"sueca": false,
+		"ferias": false
+	  }
+	},{
+		"id": "cervezas-13.1",
+		"name": {
+		  "es": "Doble Stella Artois",
+		  "en": "Stella Artois Draft",
+		  "ca": "Doble Stella Artois"
+		},
+		"price": 3,
+		"description": {
+		  "es": "Disfruta de una caña fresca de esta reconocida cerveza belga, Stella Artois, con un sabor suave y equilibrado que deleita el paladar.",
+		  "en": "Enjoy a fresh pint of this renowned Belgian beer, Stella Artois, with a smooth and balanced flavor that delights the palate.",
+		  "ca": "Gaudeix d'una canya fresca d'aquesta reconeguda cervesa belga, Stella Artois, amb un sabor suau i equilibrat que delecta el paladar."
+		},
+		"category": {
+		  "es": "cervezas",
+		  "en": "beers",
+		  "ca": "cerveses"
+		},
+		"allergens": [
+		  "gluten"
+		],
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": true,
+		  "poblenou": false,
+		  "sueca": false,
+		  "ferias": false
+		}
+	  },
+	{
+	  "id": "cervezas-14",
+	  "name": {
+		"es": "Media Stella Artois",
+		"en": "Large Stella Artois",
+		"ca": "Mitja Stella Artois"
+	  },
+	  "price": 4,
+	  "description": {
+		"es": "Disfruta de una media fresca de esta reconocida cerveza belga, Stella Artois, con un sabor suave y equilibrado que deleita el paladar.",
+		"en": "Enjoy a fresh pint of this renowned Belgian beer, Stella Artois, with a smooth and balanced flavor that delights the palate.",
+		"ca": "Gaudeix d'una canya fresca d'aquesta reconeguda cervesa belga, Stella Artois, amb un sabor suau i equilibrat que delecta el paladar."
+	  },
+	  "category": {
+		"es": "cervezas",
+		"en": "beers",
+		"ca": "cerveses"
+	  },
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cervezas-15",
+	  "name": {
+		"es": "Cerveza Alhambra 1925",
+		"en": "Alhambra 1925 Beer",
+		"ca": "Cervesa Alhambra 1925"
+	  },
+	  "price": 4,
+	  "description": {
+		"es": "Disfruta de una caña fresca de la icónica Cerveza Alhambra 1925, conocida por su sabor intenso y cuerpo robusto.",
+		"en": "Enjoy a fresh pint of the iconic Alhambra 1925 Beer, known for its intense flavor and robust body.",
+		"ca": "Gaudeix d'una canya fresca de la icònica Cervesa Alhambra 1925, coneguda pel seu sabor intens i cos robust.."
+	  },
+	  "category": {
+		"es": "cervezas",
+		"en": "beers",
+		"ca": "cerveses"
+	  },
+	  "image": "https://images.lacachapera.es/cervezas/alhambra.webp",
+	  "allergens": [
+		"gluten"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+		"id": "cervezas-16",
+		"name": {
+		  "es": "Cerveza Naturelispils ecologica sin gluten",
+		  "en": "Ecological gluten-free Naturelispils beer",
+		  "ca": "Cervesa ecològica sense gluten Naturelispils"
+		},
+		"price": 4,
+		"description": {
+		  "es": "Disfruta de una cerveza ecológica sin gluten.",
+		  "en": "Enjoy a gluten-free ecological beer.",
+		  "ca": "Gaudeix d'una cervesa ecològica sense gluten."
+		},
+		"category": {
+		  "es": "cervezas",
+		  "en": "beers",
+		  "ca": "cerveses"
+		},
+		"image": "https://images.lacachapera.es/cervezas/naturelispils.webp",
+		"availability": {
+		  "general": true,
+		  "villarroel": true,
+		  "sagrada": true,
+		  "chueca": true,
+		  "poblenou": true,
+		  "sueca": false,
+		  "ferias": false
+		}
+	},
+	{
+		"id": "cervezas-17",
+		"name": {
+		  "es": "Doble de Stella Artois",
+		  "en": "Double Stella Artois",
+		  "ca": "Doble de Stella Artois"
+		},
+		"price": 3,
+		"description": {
+		  "es": "Disfruta de una doble caña fresca de esta reconocida cerveza belga, Stella Artois, con un sabor suave y equilibrado que deleita el paladar.",
+		  "en": "Enjoy a double pint of this renowned Belgian beer, Stella Artois, with a smooth and balanced flavor that delights the palate.",
+		  "ca": "Gaudeix d'una doble canya fresca d'aquesta reconeguda cervesa belga, Stella Artois, amb un sabor suau i equilibrat que delecta el paladar."
+		},
+		"category": {
+		  "es": "cervezas",
+		  "en": "beers",
+		  "ca": "cerveses"
+		},
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": false,
+		  "poblenou": false,
+		  "sueca": true,
+		  "ferias": false
+		}
+	},
+	{
+		"id": "cervezas-18",
+		"name": {
+		  "es": "Doble de Clara",
+		  "en": "Double Clara",
+		  "ca": "Doble de Clara"
+		},
+		"price": 3,
+		"description": {
+		  "es": "Una cerveza ligera y refrescante, perfecta para combatir el calor.",
+		  "en": "A light and refreshing beer, perfect for combating the heat.",
+		  "ca": "Una cervesa lleugera i frescor, perfecta per a combatre el calor."
+		},
+		"category": {
+		  "es": "cervezas",
+		  "en": "beers",
+		  "ca": "cerveses"
+		},
+		
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": false,
+		  "poblenou": false,
+		  "sueca": true,
+		  "ferias": false
+		}
+	},
+	{
+		"id": "cervezas-19",
+		"name": {
+		  "es": "Polar Premium Beer 33Cl Normal",
+		  "en": "Polar Premium Beer 33Cl Normal",
+		  "ca": "Polar Premium Beer 33Cl Normal"
+		},
+		"price": 4,
+		"description": {
+		  "es": "Polar Premium Beer es una cerveza de carácter fuerte, con un cuerpo denso y espuma cremosa, diseñada para ofrecer un equilibrio perfecto entre su contenido de alcohol y amargor. Presenta un color dorado intenso, producto del tostado de la cebada malteada, y una espuma blanca densa",
+		  "en": "Polar Premium Beer is a strong-willed beer with a dense body and creamy foam, designed to offer a perfect balance between alcohol content and bitterness.It has an intense golden color, a result of the roasted malted barley, and a dense white foam.",
+		  "ca": "Una cervesa lleugera i frescor, perfecta per a combatre el calor."
+		},
+		"category": {
+		  "es": "cervezas",
+		  "en": "beers",
+		  "ca": "cerveses"
+		},
+		"image": "https://images.lacachapera.es/cervezas/polar-premium.png",
+		"availability": {
+		  "general": true,
+		  "villarroel": true,
+		  "sagrada": true,
+		  "chueca": true,
+		  "poblenou": true,
+		  "sueca": true,
+		  "ferias": false
+		}
+	},
+	{
+	  "id": "cocteles-1",
+	  "name": {
+		"es": "Guarapita",
+		"en": "Guarapita",
+		"ca": "Guarapita"
+	  },
+	  "price": 9,
+	  "description": {
+		"es": "Un trago venezolano hecho a base de aguardiente y frutas, una explosión de sabor tropical.",
+		"en": "A Venezuelan drink made from aguardiente and fruits, a tropical flavor explosion.",
+		"ca": "Un trago veneçolà fet a base d'aiguardent i fruites, una explosió de sabor tropical."
+	  },
+	  "category": {
+		"es": "cócteles",
+		"en": "cocktails",
+		"ca": "còctels"
+	  },
+	  "image": "https://images.lacachapera.es/cocteles/guarapita.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cocteles-2",
+	  "name": {
+		"es": "Papelron",
+		"en": "Papelron",
+		"ca": "Papelron"
+	  },
+	  "price": 9,
+	  "description": {
+		"es": "Una bebida alcohólica venezolana, fusión de ron y papelón (caña de azúcar morena sin refinar).",
+		"en": "A Venezuelan alcoholic beverage, a fusion of rum and brown sugar loaf papelón (unrefined brown sugar cane).",
+		"ca": "Una beguda alcohòlica veneçolana, fusió de ron i papelón (canya de sucre morena sense refinar)."
+	  },
+	  "category": {
+		"es": "cócteles",
+		"en": "cocktails",
+		"ca": "còctels"
+	  },
+	  "image": "https://images.lacachapera.es/cocteles/papelron.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cocteles-3",
+	  "name": {
+		"es": "Daiquiri de frutas",
+		"en": "Fruit Daiquiri",
+		"ca": "Daiquiri de fruites"
+	  },
+	  "price": 9,
+	  "description": {
+		"es": "Un cóctel refrescante, perfecto para disfrutar en días soleados.",
+		"en": "A refreshing cocktail, perfect for sunny days.",
+		"ca": "Un refrescant còctel, perfecte per gaudir en dies assolellats."
+	  },
+	  "category": {
+		"es": "cócteles",
+		"en": "cocktails",
+		"ca": "còctels"
+	  },
+	  "image": "https://images.lacachapera.es/cocteles/daiquiri.webp",
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "cocteles-4",
+	  "name": {
+		"es": "Tinto de Verano",
+		"en": "Summer red wine",
+		"ca": "Vi negre d'estiu"
+	  },
+	  "price": 4.6,
+	  "description": {
+		"es": "Refrescante bebida típica del verano español, hecha con vino tinto y refresco de limón. Perfecta para los días calurosos.",
+		"en": "A refreshing summer drink typical of Spain, made with red wine and lemon soda. Perfect for hot days.",
+		"ca": "Beguda refrescant típica de l'estiu espanyol, feta amb vi negre i refresc de llimona. Perfecta per als dies calorosos."
+	  },
+	  "category": {
+		"es": "cócteles",
+		"en": "cocktails",
+		"ca": "còctels"
+	  },
+	  "image": "https://images.lacachapera.es/cocteles/tinto.jpeg",
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "chupitos-1",
+	  "name": {
+		"es": "Chupitos Básicos",
+		"en": "Basic Shots",
+		"ca": "Xopets bàsics"
+	  },
+	  "price": 2,
+	  "description": {
+		"es": "Bailys, Ron, Licor de Hierbas, Frangélico, Aguardiente, Tequila, Anis, Limoncelo",
+		"en": "Baileys, Rum, Herbal Liqueur, Frangelico, Aguardiente, Tequila, Anis, Limoncelo",
+		"ca": "Bailys, Ron, Licor de Hierbas, Frangélico, Aguardiente, Tequila, Anis, Limoncelo"
+	  },
+	  "category": {
+		"es": "chupitos",
+		"en": "shots",
+		"ca": "xopets"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "chupitos-2",
+	  "name": {
+		"es": "Chupitos Premium",
+		"en": "Premium Shots",
+		"ca": "Xopets premium"
+	  },
+	  "price": 3,
+	  "description": {
+		"es": "Whisky, Santa Teresa, Cacique",
+		"en": "Whisky, Rum Santa Teresa, Rum Cacique.",
+		"ca": "Whisky, Santa Teresa, Cacique"
+	  },
+	  "category": {
+		"es": "chupitos",
+		"en": "shots",
+		"ca": "xopets"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-1",
+	  "name": {
+		"es": "Picaña (200 gr)",
+		"en": "Picanha (200 gr)",
+		"ca": "Picanha (200 gr)"
+	  },
+	  "price": 10.95,
+	  "description": {
+		"es": "Corte tierno y sabroso de carne de res, asado a la perfección, destacando por su jugosidad y rico sabor. Servido listo para disfrutar.",
+		"en": "Tender and flavorful beef cut, perfectly roasted, known for its juiciness and rich flavor. Served ready to enjoy.",
+		"ca": "Tall tendre i saborós de carn de vedella, rostit a la perfecció, destacant per la seva sucositat i ric sabor. Servit llest per gaudir"
+	  },
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": true
+	  }
+	},
+	{
+	  "id": "raciones-2",
+	  "name": {
+		"es": "Nata Criolla (30 gr)",
+		"en": "Nata Criolla (30 gr)",
+		"ca": "Nata Criolla (30 gr)"
+	  },
+	  "price": 2,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-3",
+	  "name": {
+		"es": "Guasacaca",
+		"en": "Guasacaca",
+		"ca": "Guasacaca"
+	  },
+	  "price": 2,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-4",
+	  "name": {
+		"es": "Salsa Tártara (30 gr)​",
+		"en": "Tartar Sauce (30 gr)",
+		"ca": "Salsa Tártara (30 gr)"
+	  },
+	  "price": 0.55,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"mostaza",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-5",
+	  "name": {
+		"es": "Salsa Picante",
+		"en": "Spycy Sauce",
+		"ca": "Salsa Picant"
+	  },
+	  "price": 0.55,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"mostaza",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-6",
+	  "name": {
+		"es": "Queso Llanero Asado (115gr)",
+		"en": "Grilled Llanero Cheese (115gr)",
+		"ca": "Formatge Llanero a la graella (115gr)"
+	  },
+	  "price": 4.25,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-7",
+	  "name": {
+		"es": "Queso Llanero Rallado (100 gr)",
+		"en": "Grated Llanero Cheese (100 gr)",
+		"ca": "Formatge Llanero ratllat (100 gr)"
+	  },
+	  "price": 3.5,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-8",
+	  "name": {
+		"es": "Queso Amarillo / Gouda Rallado (115gr)",
+		"en": "Grated Gouda Cheese (115 gr)",
+		"ca": "Formatge Gouda ratllat (115gr)"
+	  },
+	  "price": 3.5,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-9",
+	  "name": {
+		"es": "Queso De Mano Media Luna (62,5 gr)",
+		"en": "Half Moon Hand Cheese (62.5 gr)",
+		"ca": "Formatge de Mano Mitja Lluna (62,5 gr)"
+	  },
+	  "price": 3.5,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": false,
+		"villarroel": false,
+		"sagrada": false,
+		"chueca": false,
+		"poblenou": false,
+		"sueca": false,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-10",
+	  "name": {
+		"es": "Queso De Mano Media Luna (125 gr)",
+		"en": "Half Moon Hand Cheese (125 gr)",
+		"ca": "Formatge de Mano Mitja Lluna (125 gr)"
+	  },
+	  "price": 5,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-11",
+	  "name": {
+		"es": "Carne Mechada (200 gr)",
+		"en": "Shredded Beef (200 gr)",
+		"ca": "Carn Mechada (200 gr)"
+	  },
+	  "price": 8.95,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-12",
+	  "name": {
+		"es": "Junquito / Cerdo Frito (200 gr)",
+		"en": "Junquito / Fried Pork (200 gr)",
+		"ca": "Junquito / Porc Fregit (200 gr)"
+	  },
+	  "price": 8,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-13",
+	  "name": {
+		"es": "Aguacate",
+		"en": "Avocado",
+		"ca": "Alvocat"
+	  },
+	  "price": 3.5,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-14",
+	  "name": {
+		"es": "Reina Pepiada (200 gr)",
+		"en": "Reina Pepiada (200 gr)",
+		"ca": "Reina Pepiada (200 gr)"
+	  },
+	  "price": 6.95,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos",
+		"soja",
+		"mostaza",
+		"huevos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-15",
+	  "name": {
+		"es": "Pollo Mechado (150 gr)",
+		"en": "Shredded Chicken (150 gr)",
+		"ca": "Pollastre Mechado (150 gr)"
+	  },
+	  "price": 6,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "allergens": [
+		"mostaza"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-16",
+	  "name": {
+		"es": "Queso en Polvo",
+		"en": "Powdered Cheese",
+		"ca": "Formatge en pols"
+	  },
+	  "price": 3.5,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-17",
+	  "name": {
+		"es": "Bacon (4 piezas)",
+		"en": "Bacon (4 pieces)",
+		"ca": "Bacó (4 peces)"
+	  },
+	  "price": 4,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-18",
+	  "name": {
+		"es": "Caraotas Negras (Alubias Negras)",
+		"en": "Caraotas Negras (Black Beans)",
+		"ca": "Caraotas Negras (Mongetes Negres)"
+	  },
+	  "price": 3.5,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-19",
+	  "name": {
+		"es": "Mantequilla",
+		"en": "Butter",
+		"ca": "Mantega"
+	  },
+	  "price": 1,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "allergens": [
+		"lacteos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-20",
+	  "name": {
+		"es": "Racion de Pernil",
+		"en": "Pork Leg Portion",
+		"ca": "Ració de Pernil"
+	  },
+	  "price": 8.95,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-21",
+	  "name": {
+		"es": "Ración de Yuca Frita",
+		"en": "Fried Yuca Portion",
+		"ca": "Ració de iuca fregida"
+	  },
+	  "price": 4,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-22",
+	  "name": {
+		"es": "Ración de Arroz",
+		"en": "Rice Portion",
+		"ca": "Ració d'arròs"
+	  },
+	  "price": 3.5,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "raciones-23",
+	  "name": {
+		"es": "Ración de Jamon York",
+		"en": "Ham York Portion",
+		"ca": "Ració de Jamon York"
+	  },
+	  "price": 4,
+	  "category": {
+		"es": "raciones",
+		"en": "portions",
+		"ca": "racions"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+		"id": "raciones-24",
+		"name": {
+		  "es": "Ración de Huevo a la Plancha",
+		  "en": "Plancha Egg Portion",
+		  "ca": "Ració de Ou a la Plancha"
+		},
+		"price": 2,
+		"category": {
+		  "es": "raciones",
+		  "en": "portions",
+		  "ca": "racions"
+		},
+		"availability": {
+		  "general": true,
+		  "villarroel": true,
+		  "sagrada": true,
+		  "chueca": true,
+		  "poblenou": true,
+		  "sueca": true,
+		  "ferias": false
+		}
+	},
+	
+	{
+		"id": "raciones-25",
+		"name": {
+		  "es": "Ración de Cheddar para Cachinachos Normal",
+		  "en": "Cheddar Portion for Cachinachos Normal",
+		  "ca": "Ració de Cheddar per a Cachinachos Normal"
+		},
+		"price": 2,
+		"category": {
+		  "es": "raciones",
+		  "en": "portions",
+		  "ca": "racions"
+		},
+		"availability": {
+		  "general": true,
+		  "villarroel": true,
+		  "sagrada": true,
+		  "chueca": true,
+		  "poblenou": true,
+		  "sueca": true,
+		  "ferias": false
+		}
+	},
+	
+	{
+		"id": "raciones-26",
+		"name": {
+		  "es": "Ración de Chilli con carne Normal",
+		  "en": "Regular serving of chili with meat",
+		  "ca": "Porció regular de xili amb carn"
+		},
+		"price": 3.5,
+		"category": {
+		  "es": "raciones",
+		  "en": "portions",
+		  "ca": "racions"
+		},
+		"availability": {
+		  "general": true,
+		  "villarroel": true,
+		  "sagrada": true,
+		  "chueca": true,
+		  "poblenou": true,
+		  "sueca": true,
+		  "ferias": false
+		}
+	},
+	{
+		"id": "raciones-27",
+		"name": {
+		  "es": "Ración de Guacamole Normal",
+		  "en": "Regular Guacamole Serving",
+		  "ca": "Ració de Guacamole Normal"
+		},
+		"price": 3,
+		"category": {
+		  "es": "raciones",
+		  "en": "portions",
+		  "ca": "racions"
+		},
+		"availability": {
+		  "general": true,
+		  "villarroel": true,
+		  "sagrada": true,
+		  "chueca": true,
+		  "poblenou": true,
+		  "sueca": true,
+		  "ferias": false
+		}
+	},
+	{
+	  "id": "vinos-1",
+	  "name": {
+		"es": "Copa de Vino tinto",
+		"en": "Cup of Red wine",
+		"ca": "Copa de Vi negre"
+	  },
+	  "price": 3.1,
+	  "category": {
+		"es": "vinos",
+		"en": "wines",
+		"ca": "vins"
+	  },
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": "vinos-2",
+	  "name": {
+		"es": "Copa de Vino blanco",
+		"en": "Cup of White wine",
+		"ca": "Copa de Vi blanc"
+	  },
+	  "price": 3.1,
+	  "category": {
+		"es": "vinos",
+		"en": "wines",
+		"ca": "vins"
+	  },
+	  "allergens": [
+		"dioxido-de-azufre-y-sulfitos"
+	  ],
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+		"id": "vinos-3",
+		"name": {
+		  "es": "Botella de Vino tinto",
+		  "en": "Bottle of Red wine",
+		  "ca": "Botella de Vi negre"
+		},
+		"price": 14,
+		"category": {
+		  "es": "vinos",
+		  "en": "wines",
+		  "ca": "vins"
+		},
+		"allergens": [
+		  "dioxido-de-azufre-y-sulfitos"
+		],
+		"availability": {
+		  "general": true,
+		  "villarroel": true,
+		  "sagrada": true,
+		  "chueca": true,
+		  "poblenou": true,
+		  "sueca": true,
+		  "ferias": false
+		}
+	  },
+	  {
+		"id": "vinos-4",
+		"name": {
+		  "es": "Botella de Vino blanco",
+		  "en": "Bottle of White wine",
+		  "ca": "Botella de Vi blanc"
+		},
+		"price": 14,
+		"category": {
+		  "es": "vinos",
+		  "en": "wines",
+		  "ca": "vins"
+		},
+		"allergens": [
+		  "dioxido-de-azufre-y-sulfitos"
+		],
+		"availability": {
+		  "general": true,
+		  "villarroel": true,
+		  "sagrada": true,
+		  "chueca": true,
+		  "poblenou": true,
+		  "sueca": true,
+		  "ferias": false
+		}
+	  },
+	  {
+		"id": "vinos-5",
+		"name": {
+		  "es": "Botella de Cava",
+		  "en": "Bottle of Cava",
+		  "ca": "Botella de Cava"
+		},
+		"price": 15,
+		"category": {
+		  "es": "vinos",
+		  "en": "wines",
+		  "ca": "vins"
+		},
+		"allergens": [
+		  "dioxido-de-azufre-y-sulfitos"
+		],
+		"availability": {
+		  "general": true,
+		  "villarroel": true,
+		  "sagrada": true,
+		  "chueca": true,
+		  "poblenou": true,
+		  "sueca": true,
+		  "ferias": false
+		}
+	  },
+	  {
+		"id": "navidad-2",
+		"name": {
+		  "es": "Hallaca (Solo para llevar)",
+		  "en": "Hallaca (Only take away",
+		  "ca": "Hallaca (Només per portar)"
+		},
+		"image": "https://images.lacachapera.es/navidad/hallaca.webp",
+		"price": 9.5,
+		"category": {
+		  "es": "navidad",
+		  "en": "christmas",
+		  "ca": "navitat"
+		},
+				"availability": {
+					"general": false,
+					"villarroel": false,
+					"sagrada": false,
+					"chueca": false,
+					"poblenou": false,
+					"sueca": false,
+					"ferias": false
+				}
+	  },
+	  {
+		"id": "navidad-8",
+		"name": {
+		  "es": "Copa de Ponche Crema",
+		  "en": "Cream Punch Cup",
+		  "ca": "Copa de Ponche crema"
+		},
+		"price": 8.5,
+		"category": {
+		  "es": "navidad",
+		  "en": "christmas",
+		  "ca": "navitat"
+		},
+		"image": "https://images.lacachapera.es/navidad/copa.webp",
+				"availability": {
+					"general": false,
+					"villarroel": false,
+					"sagrada": false,
+					"chueca": false,
+					"poblenou": false,
+					"sueca": false,
+					"ferias": false
+				}
+	  },
+	  {
+		"id": "navidad-3",
+		"name": {
+		  "es": "Pernil Navideño (300gr)",
+		  "en": "Christmas pork (300gr)",
+		  "ca": "Pernil navidè (300gr)"
+		},
+		"price": 11.5,
+		"category": {
+		  "es": "navidad",
+		  "en": "christmas",
+		  "ca": "navitat"
+		},
+		"image": "https://images.lacachapera.es/navidad/pernil.webp",
+				"availability": {
+					"general": false,
+					"villarroel": false,
+					"sagrada": false,
+					"chueca": false,
+					"poblenou": false,
+					"sueca": false,
+					"ferias": false
+				}
+	  },
+	  {
+		"id": "navidad-4",
+		"name": {
+		  "es": "Ensalada de Gallina (300gr)",
+		  "en": "Chicken Salad (300gr)",
+		  "ca": "Ensalada de gallina (300gr)"
+		},
+		"price": 6.5,
+		"category": {
+		  "es": "navidad",
+		  "en": "christmas",
+		  "ca": "navitat"
+		},
+		"image": "https://images.lacachapera.es/navidad/ensalada.webp",
+				"availability": {
+					"general": false,
+					"villarroel": false,
+					"sagrada": false,
+					"chueca": false,
+					"poblenou": false,
+					"sueca": false,
+					"ferias": false
+				}
+	  },
+	  {
+		"id": "navidad-7",
+		"name": {
+		  "es": "Racion Pan de Jamon",
+		  "en": "Ham Bread Portion",
+		  "ca": "Ració de pa de bacó"
+		},
+		"price": 5,
+		"category": {
+		  "es": "navidad",
+		  "en": "christmas",
+		  "ca": "navitat"
+		},
+		"image": "https://images.lacachapera.es/navidad/racion-pan-de-jamon.webp",
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": false,
+		  "poblenou": false,
+		  "sueca": false,
+		  "ferias": false
+		}
+	  },
+	  {
+		"id": "navidad-6",
+		"name": {
+		  "es": "Pan de Jamon (Solo para llevar)",
+		  "en": "Ham Bread (Only Take Away)",
+		  "ca": "Pa de bacó (Només per emportar)"
+		},
+		"price": 24,
+		"category": {
+		  "es": "navidad",
+		  "en": "christmas",
+		  "ca": "navitat"
+		},
+		"image": "https://images.lacachapera.es/navidad/pan.webp",
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": false,
+		  "poblenou": false,
+		  "sueca": false,
+		  "ferias": false
+		}
+	  },
+	  {
+		"id": "navidad-5",
+		"name": {
+		  "es": "Ponche Crema Botella (1Lts)",
+		  "en": "Cream Punch Bottle (1Lts)",
+		  "ca": "Ponche crema garrafa (1Lts)"
+		},
+		"price": 20,
+		"category": {
+		  "es": "navidad",
+		  "en": "christmas",
+		  "ca": "navitat"
+		},
+		"image": "https://images.lacachapera.es/navidad/ponche.webp",
+				"availability": {
+					"general": false,
+					"villarroel": false,
+					"sagrada": false,
+					"chueca": false,
+					"poblenou": false,
+					"sueca": false,
+					"ferias": false
+				}
+	  },
+	  {
+		"id": "navidad-8",
+		"name": {
+		  "es": "Arepa navideña",
+		  "en": "Christmas arepa",
+		  "ca": "Arepa navidè"
+		},
+		"price": 12,
+		"description": {
+		"es": "Pernil de cerdo al horno, ensalada de gallina y queso amarillo gouda",
+		"ca": "Pernil de porc al forn, ensalada de gallina i formatge gouda",
+		"en": "Pork roast, chicken salad and gouda yellow cheese"
+	  },
+		"category": {
+		  "es": "arepas",
+		  "en": "arepas",
+		  "ca": "arepes"
+		},
+		"image": "https://images.lacachapera.es/arepas/navidena.webp",
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": false,
+		  "poblenou": false,
+		  "sueca": false,
+		  "ferias": false
+		}
+	  },
+	  {
+		"id": "navidad-9",
+		"name": {
+		  "es": "[COMBO] Ven a mi Casa esta Navidad (8 personas)",
+		  "en": "[COMBO] Come to my house this Christmas (8 people)",
+		  "ca": "[COMBO] Vine a casa meva aquest Nadal (8 persones)"
+		},
+		"price": 210,
+		"description": {
+		"es": "8 Hallacas, 2 Panes de Jamon, 4 Racion de pernil, 4 Racion de ensalada de gallina, 2 Ponche Crema (1 litro)",
+		"ca": "8 Troballes, 2 Pans de Pernil, 4 Racio de jamón, 4 Racio d'amanida de gallina, 2 Ponche Crema (1 litre)",
+		"en": "8 Hallacas, 2 Ham Breads, 4 Portions of Roast Pork, 4 Portions of Chicken Salad, 2 Cream Punches (1 liter)"
+	  },
+		"category": {
+		"es": "navidad",
+		"en": "christmas",
+		"ca": "navitat"
+		},
+		"image": "#",
+				"availability": {
+					"general": false,
+					"villarroel": false,
+					"sagrada": false,
+					"chueca": false,
+					"poblenou": false,
+					"sueca": false,
+					"ferias": false
+				}
+	  },
+	  
+	  {
+		"id": "navidad-10",
+		"name": {
+		  "es": "[COMBO] La Grey Zuliana (4 personas)",
+		  "en": "[COMBO] La Grey Zuliana (4 peoples)",
+		  "ca": "[COMBO] La Grey Zuliana (4 pax)"
+		},
+		"price": 105,
+		"description": {
+		"es": "4 Hallacas, 1 Pan de Jamon, 2 Racion de pernil, 2 Racion de ensalada de gallina, 1 Ponche Crema (1 litro)",
+		"ca": "4 Troballes, 1 Pa de Pernil, 2 Racio de jamón, 2 Racio d'amanida de gallina, 1 Ponche Crema (1 litre)",
+		"en": "4 Hallacas, 1 Ham Bread, 2 Portions of Roast Pork, 2 Portions of Chicken Salad, 1 Ponche Crema (1 liter)"
+	  },
+		"category": {
+		"es": "navidad",
+		"en": "christmas",
+		"ca": "navitat"
+		},
+		"image": "#",
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": false,
+		  "poblenou": false,
+		  "sueca": false,
+		  "ferias": false
+		}
+	  },
+
+	  
+	  {
+		"id": "navidad-11",
+		"name": {
+		  "es": "[COMBO] La Grey Zuliana (4 personas)",
+		  "en": "[COMBO] Fire at the Cannon (2 people)",
+		  "ca": "[COMBO] Foc al Canó (2 persones)"
+		},
+		"price": 72,
+		"description": {
+		"es": "2 Hallacas, 1 Pan de Jamon, 1 Racion de pernil, 1 Racion de ensalada de gallina, 1 Ponche Crema (1 litro)",
+		"ca": "2 Troballes, 1 Pa de Pernil, 1 Racio de jamón, 1 Racio d'amanida de gallina, 1 Ponche Crema (1 litre)",
+		"en": "2 Hallacas, 1 Ham Bread, 1 Portion of Roast Pork, 1 Portion of Chicken Salad, 1 Ponche Crema (1 liter)"
+	  },
+		"category": {
+		"es": "navidad",
+		"en": "christmas",
+		"ca": "navitat"
+		},
+		"image": "#",
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": false,
+		  "poblenou": false,
+		  "sueca": false,
+		  "ferias": false
+		}
+	  },
+
+
+	{
+	  "id": 111,
+	  "name": {
+		"es": "Cachapa del dia",
+		"en": "Menu of the day",
+		"ca": "Menu del dia"
+	  },
+	  "price": 13.9,
+	  "description": {
+		"es": "El menú incluye la cachapa del día, bebida, postre o café, sin aplicar descuentos ni otras promociones, disponible de lunes a viernes, excepto festivos, de 13:00 a 16:30 hrs",
+		"ca": "El menú inclou la cachapa del dia, beguda, postres o cafè, sense aplicar descomptes ni altres promocions, disponible de dilluns a divendres, excepte festius, de 13:00 a 16:30 hores.",
+		"en": "The menu includes the cachapa of the day, drink, dessert or coffee, without applying discounts or other promotions, available from Monday to Friday, except holidays, from 1:00 PM to 4:30 PM."
+	  },
+	  "category": {
+		"es": "menu del dia",
+		"en": "menu of the day",
+		"ca": "menu del dia"
+	  },
+	  "days": {
+		"lunes": "Cachapa Tradicional",
+		"martes": "Cachapa Mixta Cubiro",
+		"miercoles": "Cachapa Caraqueña",
+		"jueves": "Cachapa Tradicional",
+		"viernes": "Cachapa Mixta Cubiro"
+	  },
+	  "images": {
+		"lunes": "https://images.lacachapera.es/cachapas/cachapa-tradicional.webp",
+		"martes": "https://images.lacachapera.es/cachapas/cachapa-mixta-cubiro.webp",
+		"miercoles": "https://images.lacachapera.es/cachapas/cachapa-mixta-caraquena.webp",
+		"jueves": "https://images.lacachapera.es/cachapas/cachapa-tradicional.webp",
+		"viernes": "https://images.lacachapera.es/cachapas/cachapa-mixta-cubiro.webp"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+	  "id": 112,
+	  "name": {
+		"es": "Arepa del dia",
+		"en": "Menu of the day",
+		"ca": "Menu del dia"
+	  },
+	  "price": 12.9,
+	  "description": {
+		"es": "El menú incluye la arepa del día, bebida y postre, sin aplicar descuentos ni otras promociones, disponible de lunes a viernes, excepto festivos, de 13:00 a 16:30 hrs",
+		"ca": "El menú inclou la cachapa del dia, beguda, postres o cafè, sense aplicar descomptes ni altres promocions, disponible de dilluns a divendres, excepte festius, de 13:00 a 16:30 hores.",
+		"en": "The menu includes the cachapa of the day, drink, dessert or coffee, without applying discounts or other promotions, available from Monday to Friday, except holidays, from 1:00 PM to 4:30 PM."
+	  },
+	  "category": {
+		"es": "menu del dia",
+		"en": "menu of the day",
+		"ca": "menu del dia"
+	  },
+	  "availability": {
+		"general": true,
+		"villarroel": true,
+		"sagrada": true,
+		"chueca": true,
+		"poblenou": true,
+		"sueca": true,
+		"ferias": false
+	  }
+	},
+	{
+		"id": 113,
+		"name": {
+		  "es": "Menú Degustación Día de los Enamorados",
+		  "en": "Menú Degustación Día de los Enamorados",
+		  "ca": "Menú Degustació Día de les Enamorades"
+		},
+		"price": 38,
+		"description": {
+			"es": "Menú especial que incluye bombón de chocolate, tequeños tradicionales, cachapa mixta con costillas BBQ, postre de chocolate y bebidas selectas.",
+			"en": "Special menu including chocolate bonbon, traditional tequeños, mixed cachapa with BBQ ribs, chocolate dessert and selected drinks.",
+			"ca": "Menú especial que inclou bombó de xocolata, tequeños tradicionals, cachapa mixta amb costelles BBQ, postres de xocolata i begudes selectes."
+		},
+		"category": {
+		  "es": "degustacion",
+		  "en": "degustation",
+		  "ca": "degustació"
+		},
+		"image": "https://images.lacachapera.es/cachapas/cachapa-mixta-pasion.webp",
+		"availability": {
+		  "general": true,
+		  "villarroel": true,
+		  "sagrada": false,
+		  "chueca": true,
+		  "poblenou": true,
+		  "sueca": true,
+		  "ferias": false
+		}
+	  },
+	  {
+		"id": "empanada-1",
+		"name": {
+		  "es": "Empanada de Caraotas",
+		  "en": "Black Bean Empanada",
+		  "ca": "Empanada de Mongetes Negres"
+		},
+		"price": 3.5,
+		"description": {
+			"es": "Una combinación perfecta de caraotas (alubias negras) sazonadas envueltas en una masa dorada y crujiente.",
+			"en": "A perfect combination of black beans (black lentils) seasoned wrapped in a golden and crispy dough.",
+			"ca": "Una combinació perfecta de mongetes negres (alubies negres) sazonades envuelles en una massa daurada i crujent."
+		},
+		"category": {
+		  "es": "empanadas",
+		  "en": "empanadas",
+		  "ca": "empanades"
+		},
+		"image": "https://images.lacachapera.es/desayunos/empanada-de-caraotas.webp",
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": true,
+		  "poblenou": false,
+		  "sueca": true,
+		  "ferias": false
+		}
+	  },
+	  {
+		"id": "empanada-2",
+		"name": {
+		  "es": "Empanada de Carne Mechada",
+		  "en": "Meat Empanada",
+		  "ca": "Empanada de Carne Mechada"
+		},
+		"price": 4.5,
+		"description": {
+			"es": "Crujiente por fuera y jugosa por dentro, esta empanada está rellena con tierna carne mechada al estilo venezolano (ternera deshilachada estofada).",
+			"en": "A crispy outside and juicy inside, this empanada is filled with tender Venezuelan meat (beef shredded stewed).",
+			"ca": "Crujent per fora i jugós per dins, aquesta empanada està plena de carn mechada al estil veneçolà (boví deshilatat estofat)."
+		},
+		"category": {
+		  "es": "empanadas",
+		  "en": "empanadas",
+		  "ca": "empanadas"
+		},
+		"image": "https://images.lacachapera.es/desayunos/empanada-de-mechada.webp",
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": true,
+		  "poblenou": false,
+		  "sueca": true,
+		  "ferias": false
+		}
+	  },
+	  {
+		"id": "empanada-3",
+		"name": {
+		  "es": "Empanada de Pabellon",
+		  "en": "Pabellon Empanada",
+		  "ca": "Empanada de Pabellon"
+		},
+		"price": 4.5,
+		"description": {
+			"es": "Una deliciosa empanada rellena con los ingredientes tradicionales del plato venezolano pabellón: carne mechada (ternera deshilachada estofada), caraotas (alubias negras), tajadas (rebanadas de plátano macho maduro frito) y queso.",
+			"en": "A delicious empanada filled with the traditional ingredients of the Venezuelan pabellón: shredded beef stewed, black beans, fried ripe plantain slices and cheese.",
+			"ca": "Una deliciosa empanada plena de carn mechada al estil veneçolà (boví deshilatat estofat), mongetes negres, tajades de plàtans madurs fregits i formatge."
+		},
+		"category": {
+		  "es": "empanadas",
+		  "en": "empanadas",
+		  "ca": "empanadas"
+		},
+		"image": "https://images.lacachapera.es/desayunos/empanada-de-pabellon.webp",
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": true,
+		  "poblenou": false,
+		  "sueca": true,
+		  "ferias": false
+		}
+	  },
+	  {
+		"id": "empanada-4",
+		"name": {
+		  "es": "Empanada de Queso",
+		  "en": "Cheese Empanada",
+		  "ca": "Empanada de Queso"
+		},
+		"price": 3.5,
+		"description": {
+			"es": "Perfecta para los amantes del queso. Una empanada rellena con queso derretido que se extiende con cada mordida.",
+			"en": "Perfect for cheese lovers. A delicious empanada filled with melted cheese that spreads with each bite.",
+			"ca": "Perfecta per a les persones que adoren el formatge. Una empanada plena de formatge derretit que es estén amb cada mordida."
+		},
+		"category": {
+		  "es": "empanadas",
+		  "en": "empanadas",
+		  "ca": "empanadas"
+		},
+		"image": "https://images.lacachapera.es/desayunos/empanada-de-queso.webp",
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": true,
+		  "poblenou": false,
+		  "sueca": true,
+		  "ferias": false
+		}
+	  },
+	  {
+		"id": "empanada-5",
+		"name": {
+		  "es": "Empanada de Pollo Mechado",
+		  "en": "Chicken Empanada",
+		  "ca": "Empanada de Pollo Mechado"
+		},
+		"price": 4,
+		"description": {
+			"es": "Empanada rellena con pollo guisado, sazonado con especias y hierbas para un sabor inolvidable.",
+			"en": "Empanada filled with stewed chicken, seasoned with spices and herbs for an unforgettable flavor.",
+			"ca": "Empanada plena de carn guisada, sazonada amb espècies i herbes per a un sabor inoblidable."
+		},
+		"category": {
+		  "es": "empanadas",
+		  "en": "empanadas",
+		  "ca": "empanadas"
+		},
+		"image": "https://images.lacachapera.es/desayunos/empanada-de-pollo.webp",
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": true,
+		  "poblenou": false,
+		  "sueca": true,
+		  "ferias": false
+		}
+	  },
+	  {
+		"id": "empanada-6",
+		"name": {
+		  "es": "Empanada de Carne Molida",
+		  "en": "Ground Beef Empanada",
+		  "ca": "Empanada de Carne Molida"
+		},
+		"price": 4.5,
+		"description": {
+			"es": "Empanada rellena con sabrosa carne molida, cocida a fuego lento y aderezada con especias.",
+			"en": "Empanada filled with seasoned ground beef, slow-cooked and seasoned with spices.",
+			"ca": "Empanada plena de carn molida, cuinada a foc lent i adequades amb espècies."
+		},
+		"category": {
+		  "es": "empanadas",
+		  "en": "empanadas",
+		  "ca": "empanadas"
+		},
+		"image": "https://images.lacachapera.es/desayunos/empanada-de-carne-molida.webp",
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": true,
+		  "poblenou": false,
+		  "sueca": true,
+		  "ferias": false
+		}
+	  },
+	  {
+		"id": "empanada-6",
+		"name": {
+		  "es": "Empanada de Cazon",
+		  "en": "Cazon Empanada",
+		  "ca": "Empanada de Cazon"
+		},
+		"price": 4.5,
+		"description": {
+			"es": "Para los amantes del mar, una empanada rellena con cazón sazonado y desmenuzado, una especialidad costeña.",
+			"en": "For seafood lovers, an empanada filled with seasoned cazón shredded, a traditional Venezuelan dish.",
+			"ca": "Per a les persones que adoren el mar, una empanada plena de cazón sazonat i desmenuçat, una especialitat costeña."
+		},
+		"category": {
+		  "es": "empanadas",
+		  "en": "empanadas",
+		  "ca": "empanadas"
+		},
+		"image": "https://images.lacachapera.es/desayunos/empanada-de-cazon.webp",
+		"availability": {
+		  "general": false,
+		  "villarroel": false,
+		  "sagrada": false,
+		  "chueca": true,
+		  "poblenou": false,
+		  "sueca": true,
+		  "ferias": false
+		}
+	  }
+  ]
