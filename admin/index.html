@@ -1,0 +1,660 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel Admin - La Cachapera</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/admin.css">
+    <link rel="icon" href="../images/logo.png">
+</head>
+<body>
+    <div class="admin-layout">
+        <!-- Sidebar -->
+        <aside class="sidebar" id="sidebar">
+            <div class="sidebar-header">
+                <img src="../images/logo.png" alt="La Cachapera" class="sidebar-logo">
+                <div class="sidebar-brand">
+                    <h2>La Cachapera</h2>
+                    <span>Panel de Admin</span>
+                </div>
+            </div>
+
+            <nav class="sidebar-nav">
+                <button class="nav-item active" data-section="dashboard">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <rect x="3" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="3" width="7" height="7"></rect>
+                        <rect x="14" y="14" width="7" height="7"></rect>
+                        <rect x="3" y="14" width="7" height="7"></rect>
+                    </svg>
+                    Dashboard
+                </button>
+
+                <div class="nav-section">
+                    <div class="nav-section-title">Gestión de Menú</div>
+                </div>
+
+                <button class="nav-item" data-section="products">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                        <line x1="3" y1="6" x2="21" y2="6"></line>
+                        <path d="M16 10a4 4 0 0 1-8 0"></path>
+                    </svg>
+                    Productos
+                </button>
+
+                <button class="nav-item" data-section="categories">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="8" y1="6" x2="21" y2="6"></line>
+                        <line x1="8" y1="12" x2="21" y2="12"></line>
+                        <line x1="8" y1="18" x2="21" y2="18"></line>
+                        <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                        <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                        <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                    </svg>
+                    Categorías
+                </button>
+
+                <div class="nav-section">
+                    <div class="nav-section-title">Configuración</div>
+                </div>
+
+                <button class="nav-item" data-section="settings">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <circle cx="12" cy="12" r="3"></circle>
+                        <path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path>
+                    </svg>
+                    Configuración
+                </button>
+
+                <button class="nav-item" data-section="locales">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                        <circle cx="12" cy="10" r="3"></circle>
+                    </svg>
+                    Locales
+                </button>
+
+                <div class="nav-section">
+                    <div class="nav-section-title">Herramientas</div>
+                </div>
+
+                <button class="nav-item" data-section="migrate">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <polyline points="16 16 12 12 8 16"></polyline>
+                        <line x1="12" y1="12" x2="12" y2="21"></line>
+                        <path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"></path>
+                        <polyline points="16 16 12 12 8 16"></polyline>
+                    </svg>
+                    Migrar Datos
+                </button>
+
+                <a href="../index.html" target="_blank" class="nav-item">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                        <polyline points="15 3 21 3 21 9"></polyline>
+                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                    </svg>
+                    Ver Carta
+                </a>
+
+                <button class="nav-item" onclick="logout()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 21H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h4"></path>
+                        <polyline points="16 17 21 12 16 7"></polyline>
+                        <line x1="21" y1="12" x2="9" y2="12"></line>
+                    </svg>
+                    Cerrar Sesión
+                </button>
+            </nav>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Header -->
+            <header class="admin-header">
+                <div class="header-left">
+                    <button class="menu-toggle" id="menu-toggle">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <line x1="3" y1="12" x2="21" y2="12"></line>
+                            <line x1="3" y1="6" x2="21" y2="6"></line>
+                            <line x1="3" y1="18" x2="21" y2="18"></line>
+                        </svg>
+                    </button>
+                    <h1 class="page-title" id="page-title">Dashboard</h1>
+                </div>
+                <div class="header-right">
+                    <div class="user-info">
+                        <div class="user-avatar" id="user-avatar">A</div>
+                        <div class="user-details">
+                            <div class="user-name" id="user-name">Admin</div>
+                            <div class="user-role">Administrador</div>
+                        </div>
+                    </div>
+                </div>
+            </header>
+
+            <!-- Content Area -->
+            <div class="content-area">
+                <!-- Dashboard Section -->
+                <section id="section-dashboard" class="section active">
+                    <div class="stats-grid">
+                        <div class="stat-card">
+                            <div class="stat-icon primary">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"></path>
+                                    <line x1="3" y1="6" x2="21" y2="6"></line>
+                                    <path d="M16 10a4 4 0 0 1-8 0"></path>
+                                </svg>
+                            </div>
+                            <div class="stat-content">
+                                <h3 id="stat-products">0</h3>
+                                <p>Productos Totales</p>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon success">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <polyline points="9 11 12 14 22 4"></polyline>
+                                    <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                                </svg>
+                            </div>
+                            <div class="stat-content">
+                                <h3 id="stat-active">0</h3>
+                                <p>Productos Activos</p>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon info">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <line x1="8" y1="6" x2="21" y2="6"></line>
+                                    <line x1="8" y1="12" x2="21" y2="12"></line>
+                                    <line x1="8" y1="18" x2="21" y2="18"></line>
+                                    <line x1="3" y1="6" x2="3.01" y2="6"></line>
+                                    <line x1="3" y1="12" x2="3.01" y2="12"></line>
+                                    <line x1="3" y1="18" x2="3.01" y2="18"></line>
+                                </svg>
+                            </div>
+                            <div class="stat-content">
+                                <h3 id="stat-categories">0</h3>
+                                <p>Categorías</p>
+                            </div>
+                        </div>
+
+                        <div class="stat-card">
+                            <div class="stat-icon warning">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                                    <circle cx="12" cy="10" r="3"></circle>
+                                </svg>
+                            </div>
+                            <div class="stat-content">
+                                <h3 id="stat-locales">6</h3>
+                                <p>Locales</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <h2 class="card-title">Productos Recientes</h2>
+                            <button class="btn btn-primary btn-sm" onclick="showSection('products')">Ver Todos</button>
+                        </div>
+                        <div class="card-body">
+                            <div class="table-container">
+                                <table class="data-table" id="recent-products-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Producto</th>
+                                            <th>Categoría</th>
+                                            <th>Precio</th>
+                                            <th>Estado</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="recent-products-body">
+                                        <!-- Productos recientes se cargan dinámicamente -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Products Section -->
+                <section id="section-products" class="section">
+                    <div class="toolbar">
+                        <div class="search-box">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="11" cy="11" r="8"></circle>
+                                <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+                            </svg>
+                            <input type="text" id="product-search" placeholder="Buscar productos...">
+                        </div>
+                        <div class="filter-group">
+                            <select class="filter-select" id="filter-category">
+                                <option value="">Todas las categorías</option>
+                            </select>
+                            <select class="filter-select" id="filter-local">
+                                <option value="">Todos los locales</option>
+                                <option value="general">General</option>
+                                <option value="villarroel">Villarroel</option>
+                                <option value="sagrada">Sagrada Familia</option>
+                                <option value="chueca">Chueca</option>
+                                <option value="poblenou">Poblenou</option>
+                                <option value="sueca">Sueca</option>
+                            </select>
+                            <button class="btn btn-primary" onclick="openProductModal()">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px">
+                                    <line x1="12" y1="5" x2="12" y2="19"></line>
+                                    <line x1="5" y1="12" x2="19" y2="12"></line>
+                                </svg>
+                                Nuevo Producto
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-body" style="padding: 0;">
+                            <div class="table-container">
+                                <table class="data-table" id="products-table">
+                                    <thead>
+                                        <tr>
+                                            <th>Producto</th>
+                                            <th>Categoría</th>
+                                            <th>Precio</th>
+                                            <th>Estado</th>
+                                            <th>Acciones</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="products-body">
+                                        <!-- Productos se cargan dinámicamente -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Categories Section -->
+                <section id="section-categories" class="section">
+                    <div class="toolbar">
+                        <h2>Gestión de Categorías</h2>
+                        <button class="btn btn-primary" onclick="openCategoryModal()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px">
+                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+                            Nueva Categoría
+                        </button>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-header">
+                            <h3 class="card-title">Orden de Categorías</h3>
+                            <span class="form-hint">Arrastra para reordenar</span>
+                        </div>
+                        <div class="card-body">
+                            <div class="categories-list" id="categories-list">
+                                <!-- Categorías se cargan dinámicamente -->
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Settings Section -->
+                <section id="section-settings" class="section">
+                    <div class="card">
+                        <div class="card-header">
+                            <h2 class="card-title">Configuración General</h2>
+                        </div>
+                        <div class="card-body">
+                            <form id="settings-form">
+                                <div class="form-group">
+                                    <label>Banner Principal</label>
+                                    <div class="image-upload" id="banner-upload">
+                                        <input type="file" id="banner-input" accept="image/*" style="display:none">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                            <polyline points="21 15 16 10 5 21"></polyline>
+                                        </svg>
+                                        <p>Haz clic o arrastra una imagen</p>
+                                        <span>PNG, JPG hasta 5MB (Recomendado: 1920x400px)</span>
+                                    </div>
+                                    <div class="image-preview" id="banner-preview" style="display:none">
+                                        <img src="" alt="Banner preview">
+                                        <button type="button" class="remove-image" onclick="removeBannerPreview()">×</button>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>Logo del Restaurante</label>
+                                    <div class="image-upload" id="logo-upload">
+                                        <input type="file" id="logo-input" accept="image/*" style="display:none">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+                                            <circle cx="8.5" cy="8.5" r="1.5"></circle>
+                                            <polyline points="21 15 16 10 5 21"></polyline>
+                                        </svg>
+                                        <p>Haz clic o arrastra una imagen</p>
+                                        <span>PNG, JPG hasta 2MB (Recomendado: 200x200px)</span>
+                                    </div>
+                                    <div class="image-preview" id="logo-preview" style="display:none">
+                                        <img src="" alt="Logo preview">
+                                        <button type="button" class="remove-image" onclick="removeLogoPreview()">×</button>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label>URL Base de Imágenes de Productos</label>
+                                    <input type="url" class="form-control" id="images-base-url" placeholder="https://images.lacachapera.es/">
+                                    <span class="form-hint">URL base donde se almacenan las imágenes de productos</span>
+                                </div>
+
+                                <button type="submit" class="btn btn-primary">Guardar Configuración</button>
+                            </form>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Locales Section -->
+                <section id="section-locales" class="section">
+                    <div class="toolbar">
+                        <h2>Gestión de Locales</h2>
+                        <button class="btn btn-primary" onclick="openLocalModal()">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px">
+                                <line x1="12" y1="5" x2="12" y2="19"></line>
+                                <line x1="5" y1="12" x2="19" y2="12"></line>
+                            </svg>
+                            Nuevo Local
+                        </button>
+                    </div>
+
+                    <div class="card">
+                        <div class="card-body" style="padding: 0;">
+                            <div class="table-container">
+                                <table class="data-table">
+                                    <thead>
+                                        <tr>
+                                            <th>ID</th>
+                                            <th>Nombre</th>
+                                            <th>Estado</th>
+                                            <th>Acciones</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody id="locales-body">
+                                        <!-- Locales se cargan dinámicamente -->
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <!-- Migrate Section -->
+                <section id="section-migrate" class="section">
+                    <div class="card">
+                        <div class="card-header">
+                            <h2 class="card-title">Migrar Datos a Firebase</h2>
+                        </div>
+                        <div class="card-body">
+                            <p style="margin-bottom: 24px; color: var(--color-text-muted);">
+                                Esta herramienta te permite migrar los datos actuales del archivo <code>products.json</code> a Firebase Firestore.
+                                Solo necesitas ejecutar esto una vez al configurar el sistema.
+                            </p>
+
+                            <div class="stats-grid" style="margin-bottom: 24px;">
+                                <div class="stat-card">
+                                    <div class="stat-icon info">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+                                            <polyline points="14 2 14 8 20 8"></polyline>
+                                        </svg>
+                                    </div>
+                                    <div class="stat-content">
+                                        <h3 id="migrate-products-count">0</h3>
+                                        <p>Productos en JSON</p>
+                                    </div>
+                                </div>
+                                <div class="stat-card">
+                                    <div class="stat-icon success">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                            <polyline points="20 6 9 17 4 12"></polyline>
+                                        </svg>
+                                    </div>
+                                    <div class="stat-content">
+                                        <h3 id="migrate-firebase-count">0</h3>
+                                        <p>Productos en Firebase</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <div id="migrate-status" style="margin-bottom: 24px; display: none;">
+                                <div class="progress-bar" style="background: var(--color-border); border-radius: 8px; height: 8px; overflow: hidden;">
+                                    <div id="migrate-progress" style="background: var(--color-primary); height: 100%; width: 0%; transition: width 0.3s;"></div>
+                                </div>
+                                <p id="migrate-status-text" style="margin-top: 8px; font-size: 0.9rem; color: var(--color-text-muted);"></p>
+                            </div>
+
+                            <div style="display: flex; gap: 12px;">
+                                <button class="btn btn-primary" id="btn-migrate" onclick="startMigration()">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px">
+                                        <polyline points="16 16 12 12 8 16"></polyline>
+                                        <line x1="12" y1="12" x2="12" y2="21"></line>
+                                        <path d="M20.39 18.39A5 5 0 0 0 18 9h-1.26A8 8 0 1 0 3 16.3"></path>
+                                    </svg>
+                                    Iniciar Migración
+                                </button>
+                                <button class="btn btn-secondary" onclick="checkMigrationStatus()">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:18px;height:18px">
+                                        <polyline points="23 4 23 10 17 10"></polyline>
+                                        <path d="M20.49 15a9 9 0 1 1-2.12-9.36L23 10"></path>
+                                    </svg>
+                                    Verificar Estado
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+    </div>
+
+    <!-- Product Modal -->
+    <div class="modal-overlay" id="product-modal">
+        <div class="modal modal-lg">
+            <div class="modal-header">
+                <h2 class="modal-title" id="product-modal-title">Nuevo Producto</h2>
+                <button class="modal-close" onclick="closeProductModal()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="product-form">
+                    <input type="hidden" id="product-id">
+
+                    <div class="tabs">
+                        <button type="button" class="tab-btn active" data-tab="basic">Información Básica</button>
+                        <button type="button" class="tab-btn" data-tab="details">Detalles</button>
+                        <button type="button" class="tab-btn" data-tab="availability">Disponibilidad</button>
+                    </div>
+
+                    <!-- Basic Info Tab -->
+                    <div class="tab-content active" id="tab-basic">
+                        <div class="form-grid">
+                            <div class="form-group">
+                                <label>Nombre (Español) <span class="required">*</span></label>
+                                <input type="text" class="form-control" id="product-name-es" required>
+                            </div>
+                            <div class="form-group">
+                                <label>Nombre (Inglés)</label>
+                                <input type="text" class="form-control" id="product-name-en">
+                            </div>
+                            <div class="form-group">
+                                <label>Nombre (Catalán)</label>
+                                <input type="text" class="form-control" id="product-name-ca">
+                            </div>
+                            <div class="form-group">
+                                <label>Categoría <span class="required">*</span></label>
+                                <select class="form-control" id="product-category" required>
+                                    <option value="">Seleccionar categoría</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <label>Precio (€) <span class="required">*</span></label>
+                                <input type="number" class="form-control" id="product-price" step="0.01" min="0" required>
+                            </div>
+                            <div class="form-group">
+                                <label>URL de Imagen</label>
+                                <input type="url" class="form-control" id="product-image" placeholder="https://...">
+                            </div>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label>Descripción (Español)</label>
+                            <textarea class="form-control" id="product-desc-es" rows="3"></textarea>
+                        </div>
+                        <div class="form-group full-width">
+                            <label>Descripción (Inglés)</label>
+                            <textarea class="form-control" id="product-desc-en" rows="3"></textarea>
+                        </div>
+                        <div class="form-group full-width">
+                            <label>Descripción (Catalán)</label>
+                            <textarea class="form-control" id="product-desc-ca" rows="3"></textarea>
+                        </div>
+                    </div>
+
+                    <!-- Details Tab -->
+                    <div class="tab-content" id="tab-details">
+                        <div class="form-group">
+                            <label>Alérgenos</label>
+                            <div class="allergens-grid" id="allergens-grid">
+                                <!-- Alérgenos se cargan dinámicamente -->
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label>Salsas Disponibles</label>
+                            <input type="text" class="form-control" id="product-sauces" placeholder="tartara, nata, brava (separadas por coma)">
+                            <span class="form-hint">Introduce las salsas separadas por coma</span>
+                        </div>
+                    </div>
+
+                    <!-- Availability Tab -->
+                    <div class="tab-content" id="tab-availability">
+                        <div class="form-group">
+                            <label>Disponibilidad por Local</label>
+                            <div class="availability-grid" id="availability-grid">
+                                <!-- Disponibilidad se carga dinámicamente -->
+                            </div>
+                        </div>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" onclick="closeProductModal()">Cancelar</button>
+                <button type="button" class="btn btn-primary" onclick="saveProduct()">Guardar Producto</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Category Modal -->
+    <div class="modal-overlay" id="category-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h2 class="modal-title" id="category-modal-title">Nueva Categoría</h2>
+                <button class="modal-close" onclick="closeCategoryModal()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="category-form">
+                    <input type="hidden" id="category-id">
+                    <div class="form-group">
+                        <label>ID de Categoría <span class="required">*</span></label>
+                        <input type="text" class="form-control" id="category-id-input" required placeholder="ej: entrantes">
+                        <span class="form-hint">Identificador único, sin espacios ni caracteres especiales</span>
+                    </div>
+                    <div class="form-group">
+                        <label>Nombre (Español) <span class="required">*</span></label>
+                        <input type="text" class="form-control" id="category-name-es" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Nombre (Inglés)</label>
+                        <input type="text" class="form-control" id="category-name-en">
+                    </div>
+                    <div class="form-group">
+                        <label>Nombre (Catalán)</label>
+                        <input type="text" class="form-control" id="category-name-ca">
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" onclick="closeCategoryModal()">Cancelar</button>
+                <button type="button" class="btn btn-primary" onclick="saveCategory()">Guardar Categoría</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Local Modal -->
+    <div class="modal-overlay" id="local-modal">
+        <div class="modal">
+            <div class="modal-header">
+                <h2 class="modal-title" id="local-modal-title">Nuevo Local</h2>
+                <button class="modal-close" onclick="closeLocalModal()">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+            <div class="modal-body">
+                <form id="local-form">
+                    <input type="hidden" id="local-id">
+                    <div class="form-group">
+                        <label>ID del Local <span class="required">*</span></label>
+                        <input type="text" class="form-control" id="local-id-input" required placeholder="ej: villarroel">
+                        <span class="form-hint">Identificador único, sin espacios ni caracteres especiales</span>
+                    </div>
+                    <div class="form-group">
+                        <label>Nombre del Local <span class="required">*</span></label>
+                        <input type="text" class="form-control" id="local-name" required>
+                    </div>
+                    <div class="form-group">
+                        <label class="checkbox-item">
+                            <input type="checkbox" id="local-active" checked>
+                            <span>Local activo</span>
+                        </label>
+                    </div>
+                </form>
+            </div>
+            <div class="modal-footer">
+                <button type="button" class="btn btn-secondary" onclick="closeLocalModal()">Cancelar</button>
+                <button type="button" class="btn btn-primary" onclick="saveLocal()">Guardar Local</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div class="toast-container" id="toast-container"></div>
+
+    <!-- Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-auth-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-firestore-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-storage-compat.js"></script>
+    <script src="js/firebase-config.js"></script>
+    <script src="js/auth.js"></script>
+    <script src="js/admin.js"></script>
+</body>
+</html>
